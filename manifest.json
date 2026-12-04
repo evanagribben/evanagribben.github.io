@@ -3,12 +3,36 @@
   "url": "https://evanagribben.github.io",
   "editions": [
     {
+      "slug": "juventus-digest-2026-12-03",
+      "pub": "juventus-digest",
+      "date": "2026-12-03",
+      "title": "Ten men, no answers: Como show Juventus how far they have to climb",
+      "dek": "Kolo Muani's early red card set up a 3-0 loss at Como that left Juventus seventh, and the board backed Spalletti while setting targets for the next three games.",
+      "src": "17-0kNFvre7NPqO_JKZy580ybXfpTR268@2026-12-03T22:49:07.809Z"
+    },
+    {
       "slug": "inter-digest-2026-12-03",
       "pub": "inter-digest",
       "date": "2026-12-03",
       "title": "Inter's December examination starts in Frosinone",
       "dek": "Inter beat Genoa twice in four days and now face unbeaten home side Frosinone and a decisive Champions League trip to Dortmund, three points behind leaders Lazio.",
       "src": "154ZJdxHw6l8j16p4w8PHPbo6Qp2xOzyB@2026-12-03T13:16:32.315Z"
+    },
+    {
+      "slug": "como-digest-2026-12-03",
+      "pub": "como-digest",
+      "date": "2026-12-03",
+      "title": "Three past Juventus, then out to Cremonese: Como's week of two faces",
+      "dek": "Como beat ten-man Juventus 3-0, then a rotated side lost 2-0 to Serie B Cremonese and left the Coppa Italia, before trips to Monza and Real Betis.",
+      "src": "1r_4KVrKoqOQJX-IxGzYz8DNiSGLi5T7K@2026-12-03T19:32:06.348Z"
+    },
+    {
+      "slug": "ac-milan-digest-2026-12-03",
+      "pub": "ac-milan-digest",
+      "date": "2026-12-03",
+      "title": "Krösche takes the keys as Amorim's Milan hit their stride",
+      "dek": "Markus Krösche arrives as Milan's CEO of Football with Amorim's side fourth, five points off the top and a busy January window ahead.",
+      "src": "1ZV0FCaC5NnOBRqVLK2K5ApXuiV-c_1NT@2026-12-03T14:12:16.583Z"
     },
     {
       "slug": "psg-digest-2026-12-02",
