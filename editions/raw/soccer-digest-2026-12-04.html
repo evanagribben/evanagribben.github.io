@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Weekly Soccer Digest</title>
+<meta name="dek" content="Manchester United sit 19th with eight points and host Coventry on Saturday, with Mauricio Pochettino winless in three league games since replacing Michael Carrick.">
+<meta name="headline" content="Eight Points From Thirteen Games: United's Fall Reaches Old Trafford">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{color-scheme:light;}
+  html{font-size:100%;}
+  body{
+    margin:0;
+    background-color:#eceae4;
+    color:#161616;
+    font-family:'Source Serif 4',Georgia,'Times New Roman',serif;
+    font-size:1.0625rem;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{width:100%;}
+  .sheet{
+    width:100%;
+    max-width:62.5rem;
+    margin:0 auto;
+    background-color:#ffffff;
+    padding:0;
+  }
+  .pad{padding-left:1rem;padding-right:1rem;}
+  @media (min-width:40rem){ .pad{padding-left:2.25rem;padding-right:2.25rem;} }
+
+  /* Stoppage Time stamp */
+  .stamp{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.6875rem;
+    letter-spacing:0.25em;
+    text-transform:uppercase;
+    color:#6b6b6b;
+    text-align:center;
+    padding-top:1.25rem;
+    padding-bottom:0.75rem;
+  }
+  /* Masthead */
+  .rule-thick{border-top:3px solid #0f2e22;}
+  .rule-thin{border-top:1px solid #d8d8d2;}
+  .rule-sec{border-top:2px solid #0f2e22;}
+  .nameplate{
+    font-family:Georgia,'Times New Roman',serif;
+    color:#0f2e22;
+    font-size:2.25rem;
+    line-height:1.12;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    text-align:center;
+    margin:0;
+    padding:1.25rem 0 0.4rem;
+  }
+  @media (min-width:40rem){ .nameplate{font-size:3.5rem;} }
+  .tagline{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.6875rem;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:#0f7a4e;
+    text-align:center;
+    padding-bottom:1rem;
+  }
+  .dateline{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.6875rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:#55605a;
+    text-align:center;
+    padding:0.7rem 0;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:0.4rem 1.1rem;
+  }
+  /* Contents */
+  .kicker{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.6875rem;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:#0f7a4e;
+    font-weight:700;
+  }
+  .toc{padding:1.1rem 0 1.2rem;}
+  .toc-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.35rem 0.5rem;
+    margin-top:0.55rem;
+    font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.9375rem;
+    font-weight:600;
+  }
+  .toc-links a{color:#0f2e22;text-decoration:none;border-bottom:1px solid #bcd6c7;padding-bottom:1px;}
+  .toc-links a:hover{color:#0f7a4e;}
+  .dot{color:#b4b4ae;}
+  .toc-row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0.6rem;}
+  .ctl{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.625rem;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:#0f2e22;
+    background:transparent;
+    border:1px solid #d8d8d2;
+    border-radius:999px;
+    padding:0.55rem 0.9rem;
+    cursor:pointer;
+    min-height:2.75rem;
+  }
+  .ctl:focus-visible{outline:3px solid #2fbf71;outline-offset:2px;}
+
+  /* Weekend strip */
+  .strip{padding:1rem 0 1.25rem;}
+  .strip ul{list-style:none;margin:0.55rem 0 0;padding:0;}
+  @media (min-width:48rem){
+    .strip ul{display:grid;grid-template-columns:1fr 1fr;column-gap:2.25rem;}
+  }
+  .strip li{
+    font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.9375rem;
+    font-weight:600;
+    padding:0.5rem 0;
+    border-bottom:1px solid #eceae4;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:0.15rem;
+  }
+  @media (min-width:30rem){
+    .strip li{flex-direction:row;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0.2rem 0.9rem;}
+  }
+  .strip .when{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.6875rem;letter-spacing:0.1em;text-transform:uppercase;color:#55605a;font-weight:700;}
+  .strip .comp{color:#0f7a4e;font-weight:700;}
+
+  /* Boxes */
+  .box-tint{
+    background-color:#f1f6f2;
+    border-top:3px solid #0f2e22;
+    padding:1.1rem 1.1rem 1.2rem;
+    margin:1.5rem 0;
+  }
+  .box-plain{
+    background-color:#ffffff;
+    border-top:1px solid #d8d8d2;
+    padding:1rem 0 1.1rem;
+    margin:1.5rem 0;
+  }
+  .box-gold{border-top-color:#9a6b10;}
+  .box h3, .box-tint h3, .box-plain h3{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.6875rem;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    color:#0f2e22;
+    margin:0 0 0.7rem;
+    font-weight:700;
+  }
+  .box-plain h3{color:#0f7a4e;}
+  .box-tint ul{margin:0;padding-left:1.1rem;}
+  .box-tint li{margin-bottom:0.6rem;}
+  .box-tint li:last-child{margin-bottom:0;}
+  .facts{margin:0;}
+  .facts div{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:0.2rem 1rem;
+    padding:0.45rem 0;
+    border-bottom:1px solid #e3e8e4;
+  }
+  .facts div:last-child{border-bottom:0;}
+  .facts dt{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.6875rem;letter-spacing:0.12em;text-transform:uppercase;color:#55605a;font-weight:700;}
+  .facts dd{margin:0;font-weight:600;}
+
+  /* Sections */
+  section{padding-top:1.5rem;}
+  .sec-head{padding-top:1.1rem;}
+  h2.sec{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.75rem;
+    letter-spacing:0.25em;
+    text-transform:uppercase;
+    color:#0f2e22;
+    font-weight:700;
+    margin:0.75rem 0 1.25rem;
+  }
+  h3.art{
+    font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-weight:800;
+    letter-spacing:-0.015em;
+    line-height:1.17;
+    font-size:1.5rem;
+    margin:1.75rem 0 0.5rem;
+    color:#161616;
+  }
+  h3.art:first-of-type{margin-top:0;}
+  h1.lead{
+    font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-weight:800;
+    letter-spacing:-0.015em;
+    line-height:1.1;
+    font-size:2rem;
+    margin:0 0 0.6rem;
+  }
+  @media (min-width:40rem){ h1.lead{font-size:2.75rem;} h3.art{font-size:1.75rem;} }
+  h4.sub{
+    font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-weight:700;
+    letter-spacing:-0.01em;
+    font-size:1.125rem;
+    color:#0f2e22;
+    margin:1.6rem 0 0.4rem;
+  }
+  .dek{
+    font-family:'Source Serif 4',Georgia,'Times New Roman',serif;
+    font-style:italic;
+    font-size:1.1875rem;
+    line-height:1.5;
+    color:#55605a;
+    margin:0 0 1.1rem;
+  }
+  .byline{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.625rem;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:#55605a;
+    margin:0 0 1rem;
+  }
+  p{margin:0 0 1.05rem;}
+  .drop::first-letter{
+    font-family:Georgia,'Times New Roman',serif;
+    float:left;
+    font-size:3.75rem;
+    line-height:0.84;
+    padding:0.22rem 0.5rem 0 0;
+    color:#0f2e22;
+    font-weight:700;
+  }
+  .pull{
+    border-left:4px solid #0f7a4e;
+    padding:0.35rem 0 0.35rem 1.1rem;
+    margin:1.6rem 0;
+    font-family:'Source Serif 4',Georgia,'Times New Roman',serif;
+    font-style:italic;
+    font-size:1.25rem;
+    line-height:1.45;
+    color:#0f2e22;
+  }
+  .pull cite{display:block;font-style:normal;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.625rem;letter-spacing:0.16em;text-transform:uppercase;color:#55605a;margin-top:0.6rem;}
+  .n{font-weight:700;font-family:'Source Serif 4',Georgia,'Times New Roman',serif;}
+  .t{font-weight:700;color:#0f7a4e;font-family:inherit;}
+  a{color:#0f7a4e;}
+  a:focus-visible{outline:3px solid #2fbf71;outline-offset:2px;}
+
+  /* Layout with sidebar */
+  .cols{display:block;}
+  @media (min-width:56.25rem){
+    .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,16.25rem);gap:2.5rem;align-items:start;}
+    .side{position:sticky;top:1.25rem;align-self:start;}
+  }
+  .side .card{
+    border-top:2px solid #0f2e22;
+    padding-top:0.75rem;
+    margin-bottom:1.75rem;
+  }
+  .side h3{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.6875rem;
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+    color:#0f2e22;
+    margin:0 0 0.6rem;
+    font-weight:700;
+  }
+  table.mini{width:100%;border-collapse:collapse;font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.8125rem;}
+  table.mini th{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.5625rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:#55605a;
+    text-align:right;
+    padding:0 0 0.35rem;
+    font-weight:700;
+    border-bottom:1px solid #d8d8d2;
+  }
+  table.mini th.l,table.mini td.l{text-align:left;}
+  table.mini td{padding:0.34rem 0;border-bottom:1px solid #f0efea;text-align:right;}
+  table.mini td.l{font-weight:600;}
+  table.mini tr.hi td{background-color:#f1f6f2;}
+  table.mini td.pos{color:#55605a;width:1.4rem;text-align:left;}
+  .cap{
+    font-family:'Source Serif 4',Georgia,'Times New Roman',serif;
+    font-size:0.8125rem;
+    line-height:1.5;
+    color:#55605a;
+    margin:0.5rem 0 0;
+  }
+
+  /* Bar chart */
+  .bars{margin:0.6rem 0 0;}
+  .bar-row{display:flex;align-items:center;gap:0.6rem;padding:0.28rem 0;flex-wrap:wrap;}
+  .bar-name{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.8125rem;font-weight:600;min-width:9.5rem;flex:1 1 9.5rem;}
+  .bar-track{flex:2 1 7rem;background:#eceae4;min-height:0.65rem;border-radius:2px;overflow:hidden;}
+  .bar-fill{display:block;background:#0f7a4e;min-height:0.65rem;border-radius:2px;}
+  .bar-val{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.8125rem;font-weight:700;width:1.5rem;text-align:right;}
+
+  /* Numbers grid */
+  .nums{display:grid;grid-template-columns:1fr;gap:1rem;}
+  @media (min-width:34rem){ .nums{grid-template-columns:1fr 1fr;} }
+  .num .fig{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:2.25rem;font-weight:800;letter-spacing:-0.02em;color:#0f2e22;line-height:1.1;}
+  .num p{margin:0.2rem 0 0;font-size:0.9375rem;line-height:1.55;}
+
+  /* In brief */
+  .brief{list-style:none;margin:0;padding:0;}
+  .brief li{padding:0.85rem 0;border-bottom:1px solid #eceae4;}
+  .brief b{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700;color:#0f2e22;}
+
+  /* Fixture lists */
+  .fix{list-style:none;margin:0.5rem 0 0;padding:0;}
+  .fix li{
+    padding:0.55rem 0;
+    border-bottom:1px solid #eceae4;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    gap:0.25rem 1rem;
+  }
+  .fix .m{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:600;font-size:0.9375rem;flex:1 1 15rem;}
+  .fix .k{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.6875rem;letter-spacing:0.1em;text-transform:uppercase;color:#55605a;font-weight:700;}
+  .fix .comp{
+    display:block;
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.6875rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:#0f7a4e;
+    font-weight:700;
+    margin-top:0.1rem;
+  }
+
+  details > summary{cursor:pointer;}
+  .feedback{
+    text-align:center;
+    padding:2rem 0 1.5rem;
+    font-family:'Source Serif 4',Georgia,'Times New Roman',serif;
+    font-size:1rem;
+  }
+  .feedback a{font-weight:600;}
+  footer.ft{
+    background-color:#0f2e22;
+    color:#dfe8e2;
+    padding:1.75rem 1rem 2rem;
+    margin-top:1.5rem;
+  }
+  footer.ft p{margin:0 0 0.7rem;font-size:0.875rem;line-height:1.6;text-align:center;color:#dfe8e2;}
+  footer.ft a{color:#9fe3bd;}
+  footer.ft .pt{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-size:0.6875rem;
+    letter-spacing:0.22em;
+    text-transform:uppercase;
+    text-align:center;
+    margin:1rem 0 0;
+    color:#9fb4a8;
+  }
+
+  /* Shrink and wrap safety: flex and grid children must be allowed to go
+     narrower than their longest word when the reader scales text up. */
+  body{overflow-wrap:break-word;}
+  .strip li > *, .fix li > *, .facts div > *, .bar-row > *{min-width:0;}
+  .facts dt, .facts dd{flex:1 1 10rem;}
+  .facts dd{text-align:right;}
+  .strip li .when, .fix li .k{flex:0 1 auto;}
+  .strip li span:first-child, .fix li .m{flex:1 1 12rem;min-width:0;}
+  table.mini{table-layout:auto;}
+  table.mini td, table.mini th{overflow-wrap:break-word;}
+  table.mini td.l{word-break:normal;}
+  .bar-name{min-width:0;}
+  .toc-links a{overflow-wrap:break-word;}
+  .nums .fig{overflow-wrap:normal;}
+  h1.lead, h3.art, h4.sub, .nameplate{overflow-wrap:break-word;}
+
+  .tscroll{overflow-x:auto;overflow-y:visible;-webkit-overflow-scrolling:touch;}
+  .tscroll:focus-visible{outline:3px solid #2fbf71;outline-offset:2px;}
+  table.mini{min-width:100%;}
+
+  /* Highlighted names and fixture labels break mid-word rather than push the
+     page sideways when a reader scales text far beyond the default. */
+  .n, .t, .strip li span, .fix li span, .bar-name, .brief b{overflow-wrap:anywhere;}
+  @media (prefers-reduced-motion:reduce){ *{animation:none !important;transition:none !important;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="sheet">
+
+  <div class="pad">
+    <div class="stamp">Stoppage Time</div>
+  </div>
+
+  <div class="pad rule-thick">
+    <h1 class="nameplate">The Weekly Soccer Digest</h1>
+    <div class="tagline">The world game, every Friday</div>
+  </div>
+  <div class="pad rule-thin">
+    <div class="dateline">
+      <span>Edition No. 1</span>
+      <span>Friday, December 4, 2026</span>
+      <span>Weekend Preview</span>
+    </div>
+  </div>
+
+  <div class="pad rule-thin">
+    <nav class="toc" aria-label="In this edition">
+      <div class="toc-row">
+        <span class="kicker">In this edition</span>
+        <button class="ctl" type="button" id="toggler" aria-expanded="true" aria-controls="sections">Collapse all</button>
+      </div>
+      <div class="toc-links">
+        <a href="#the-lead">The Lead</a><span class="dot">&middot;</span>
+        <a href="#transfer-news">Transfer News</a><span class="dot">&middot;</span>
+        <a href="#around-the-leagues">Around the Leagues</a><span class="dot">&middot;</span>
+        <a href="#numbers-of-the-week">Numbers of the Week</a><span class="dot">&middot;</span>
+        <a href="#in-brief">In Brief</a><span class="dot">&middot;</span>
+        <a href="#what-to-watch">What to Watch</a>
+      </div>
+    </nav>
+  </div>
+
+  <div class="pad rule-thin">
+    <div class="strip">
+      <span class="kicker">This weekend</span>
+      <ul>
+        <li><span><span class="comp">PL</span> Chelsea v Liverpool</span><span class="when">Sat 4:30am PT</span></li>
+        <li><span><span class="comp">PL</span> Manchester United v Coventry City</span><span class="when">Sat 7:00am PT</span></li>
+        <li><span><span class="comp">PL</span> Brentford v Manchester City</span><span class="when">Sat 12:00pm PT</span></li>
+        <li><span><span class="comp">La Liga</span> Barcelona v Celta Vigo</span><span class="when">Sat 12:00pm PT</span></li>
+        <li><span><span class="comp">Bundesliga</span> Schalke v Borussia Dortmund</span><span class="when">Sun 6:30am PT</span></li>
+        <li><span><span class="comp">Serie A</span> Lazio v Atalanta</span><span class="when">Sun 6:00am PT</span></li>
+        <li><span><span class="comp">La Liga</span> Athletic Club v Real Madrid</span><span class="when">Sun 7:15am PT</span></li>
+        <li><span><span class="comp">MLS</span> Vancouver Whitecaps v San Jose Earthquakes</span><span class="when">Sun 3:30pm PT</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="pad">
+    <div class="box-tint">
+      <h3>If you read nothing else</h3>
+      <ul>
+        <li>Manchester United are 19th with eight points from thirteen games and host Coventry City on Saturday, Mauricio Pochettino winless in three.</li>
+        <li>Lamine Yamal is out until January with a hamstring injury and will miss Barcelona's home tie against Manchester City on Tuesday.</li>
+        <li>Lazio lead Serie A on 35 points after thirteen games, still unbeaten, and alone at the top for the first time since 2010.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="pad">
+  <div class="cols">
+  <main id="sections">
+
+  
+  <section class="sec-head rule-sec" id="the-lead" data-toc="The Lead">
+    <h2 class="sec">The Lead</h2>
+
+    <h1 class="lead">Eight Points From Thirteen Games: United's Fall Reaches Old Trafford</h1>
+    <p class="dek">Coventry City visit on Saturday with Manchester United second from bottom, a football director just sacked, a manager who has lost all three of his league matches and a squad that has not won in the league since September. This is no longer a bad run. It is a relegation fight.</p>
+    <p class="byline">Premier League &middot; Matchweek 14 &middot; Old Trafford, Saturday 7:00am Pacific</p>
+
+    <p class="drop">There is a particular kind of silence that settles over a stadium when a crowd stops expecting. Old Trafford has been inching toward it for a decade, but the numbers now in front of Manchester United are not the numbers of a club underachieving. They are the numbers of a club going down.</p>
+
+    <p>Thirteen matches. One win. Eight points. Nineteenth place. Three points from safety, and a goal difference of minus fourteen that is the second worst in the division.</p>
+
+    <p>Saturday's visitors are Coventry City, promoted in the summer, five wins and eight defeats into their season and sitting fourteenth on fifteen points. On any reasonable reading of the last thirty years, this is a fixture Manchester United win without discussion. On the evidence of the last three months, it is the single most important match of their season so far.</p>
+
+    <h4 class="sub">A start without precedent in 105 years</h4>
+
+    <p><span class="n">Mauricio Pochettino</span> arrived on 18 November, four days after <span class="n">Michael Carrick</span> was dismissed with the club eighteenth. He has lost all three of his Premier League matches in charge. The last <span class="t">Manchester United</span> manager to open with three straight league defeats was John Chapman, in November 1921.</p>
+
+    <p>The most recent was the most instructive. United lost 2-1 at <span class="t">Newcastle United</span> on 2 December, undone by a <span class="n">Harvey Barnes</span> brace, stretching their league winless run to eleven matches. Opta's model, cited by Yahoo Sports this week, <a href="https://sports.yahoo.com/soccer/articles/manchester-united-plunge-historic-relegation-142315166.html" target="_blank" rel="noopener noreferrer">puts their relegation probability at 39.4 percent</a>. For a club of United's resources that figure is less a projection than an indictment.</p>
+
+    <p>Pochettino, to his credit, has not pretended otherwise. Asked this week whether a change of manager could fix things quickly, he was blunt. Speaking before the Coventry game he said rebuilding would take time and that there is no instant remedy available to him.</p>
+
+    <div class="pull">
+      That is not a magic touch. We are not in a business you can change things straight away and always it is a matter of time.
+      <cite>Mauricio Pochettino, Manchester United head coach</cite>
+    </div>
+
+    <p>He added, in remarks relayed by <span class="n">Fabrizio Romano</span> on Friday, that the squad is "not in our best mental state", and that confidence is the thing being rebuilt before anything tactical. It is an honest diagnosis. It is also an admission that the team arriving at Old Trafford on Saturday is psychologically fragile against a side with nothing to lose.</p>
+
+    <h4 class="sub">The boardroom keeps moving</h4>
+
+    <p>The sporting problem is nested inside a structural one. Football director <span class="n">Jason Wilcox</span> <a href="https://www.aljazeera.com/sports/2026/12/1/manchester-united-can-protests-and-relegation-threat-lead-to-more-change" target="_blank" rel="noopener noreferrer">was removed on Tuesday 1 December</a>, a departure that had been demanded by sections of the support for months. Head of recruitment Christopher Vivell has effectively absorbed his responsibilities, which means the German will lead the most consequential January window the club has faced in years.</p>
+
+    <p>The Athletic's <span class="n">Laurie Whitwell</span> reported that <span class="n">Joel Glazer</span> is taking an increased interest in day-to-day matters following Wilcox's exit.</p>
+
+    <p>Club sources told BBC Sport they strongly reject the suggestion of significantly increased Glazer involvement. Both things can be reported; only one can be true, and the fact that the question is live at all tells you how much authority has drained out of the building since Sir Jim Ratcliffe's INEOS took charge of football operations.</p>
+
+    <h4 class="sub">A squad short of the obvious things</h4>
+
+    <p>Pochettino <a href="https://dave.sport/news/man-utd-coventry-team-news/" target="_blank" rel="noopener noreferrer">confirmed on Friday</a> that <span class="n">Marcus Rashford</span>, <span class="n">Benjamin Sesko</span>, <span class="n">Carlos Baleba</span> and <span class="n">Manuel Ugarte</span> remain unavailable for Saturday. <span class="n">Harry Maguire</span> returns from suspension. Sesko, the summer's marquee forward signing, has been out for most of the season with a shin problem and is not expected back until January, which has left the manager playing wingers as centre-forwards.</p>
+
+    <p>That absence shows in the scoring. United have two players in the division's top ten goalscorers, <span class="n">Bryan Mbeumo</span> and <span class="n">Bruno Fernandes</span>, on four each. Neither is a striker. Pochettino told both Mbeumo and <span class="n">Matheus Cunha</span> this week that when chances come, "they need to show that we were wrong". It is the language of a manager who has already made his judgements and is daring the players to overturn them.</p>
+
+    <p>Alan Shearer, speaking to the Daily Mail, called this "the worst Man United team I can remember in my footballing time" and criticised Fernandes' body language. Shearer has watched United since the Premier League began. That sentence is the week's most quoted line in English football, and nobody at Old Trafford has seriously disputed it.</p>
+
+    <h4 class="sub">What Saturday actually decides</h4>
+
+    <p>Nothing mathematical. But December is the month that settles whether a bad season becomes a catastrophic one.</p>
+
+    <p> United play Coventry on Saturday, then travel to <span class="t">RB Leipzig</span> in the Champions League on Tuesday sitting nineteenth in the league phase on seven points, outside even the play-off places on current form. A defeat on Saturday would leave them having taken four points from fifteen available since mid-October, with a Champions League trip immediately after and a January window they are entering as the most desperate buyer in Europe.</p>
+
+    <p>Clubs do not get relegated in December. They get relegated because of December. Coventry will arrive knowing exactly that.</p>
+
+    <div class="box-tint">
+      <h3>Key facts: United's season so far</h3>
+      <dl class="facts">
+        <div><dt>League position</dt><dd>19th, 8 points from 13</dd></div>
+        <div><dt>Record</dt><dd>1 win, 5 draws, 7 defeats</dd></div>
+        <div><dt>Goal difference</dt><dd>Minus 14</dd></div>
+        <div><dt>League winless run</dt><dd>11 matches</dd></div>
+        <div><dt>Manager</dt><dd>Mauricio Pochettino, from 18 Nov</dd></div>
+        <div><dt>Pochettino's league record</dt><dd>Played 3, lost 3</dd></div>
+        <div><dt>Gap to safety</dt><dd>3 points</dd></div>
+        <div><dt>Opta relegation chance</dt><dd>39.4 percent</dd></div>
+      </dl>
+    </div>
+
+    <div class="box-plain">
+      <h3>The relegation race</h3>
+      <div class="tscroll" tabindex="0" role="group" aria-label="League table"><table class="mini">
+        <thead><tr><th class="l" scope="col">&nbsp;</th><th class="l" scope="col">Club</th><th scope="col">P</th><th scope="col">GD</th><th scope="col">Pts</th></tr></thead>
+        <tbody>
+          <tr><td class="pos">16</td><td class="l">Fulham</td><td>13</td><td>-3</td><td>12</td></tr>
+          <tr><td class="pos">17</td><td class="l">Ipswich Town</td><td>13</td><td>-9</td><td>12</td></tr>
+          <tr><td class="pos">18</td><td class="l">Sunderland</td><td>13</td><td>-12</td><td>9</td></tr>
+          <tr class="hi"><td class="pos">19</td><td class="l">Manchester United</td><td>13</td><td>-14</td><td>8</td></tr>
+          <tr><td class="pos">20</td><td class="l">Crystal Palace</td><td>13</td><td>-17</td><td>7</td></tr>
+        </tbody>
+      </table></div>
+      <p class="cap">The bottom five after thirteen matches. Fulham and Ipswich are level on 12 points, Sunderland have 9, Manchester United 8 and Crystal Palace 7. The bottom three go down.</p>
+    </div>
+
+    <h3 class="art">Sixteen Years Later, Lazio Are Alone At The Top</h3>
+    <p class="dek">Gennaro Gattuso inherited a club in open revolt with its own supporters. Thirteen matches into Serie A, his side are unbeaten, five points clear of Inter and preparing for a Supercoppa final.</p>
+
+    <p>If Manchester United are the season's cautionary tale, <span class="t">Lazio</span> are its rebuttal. The Biancocelesti lead Serie A on 35 points from thirteen games, with eleven wins, two draws and no defeats, thirty goals scored and ten conceded. According to the Lega Serie A's own historical comparison, calculated at three points for a win across all seasons, only Juventus and Napoli had ever reached 35 points at this stage before.</p>
+
+    <p>They have not finished a matchday alone at the summit since 2010, when Edy Reja was in charge. <span class="n">Gennaro Gattuso</span> arrived in June 2026 after a bruising spell with the Italy national team, into a club whose summer was defined by protest and uncertainty. He was named Serie A <a href="https://en.legaseriea.it/serie-a/news/gennaro-gattuso-philadelphia-coach-of-the-month-for-october" target="_blank" rel="noopener noreferrer">coach of the month for October</a>. Last weekend his side won 2-1 at <span class="t">Torino</span> through <span class="n">Oliver Provstgaard</span> and <span class="n">Gustav Isaksen</span>.</p>
+
+    <p>President <span class="n">Claudio Lotito</span>, <a href="https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/01-152979409/lotito_gattuso_entrato_nel_mio_cuore_lazio_in_testa_non_la_mia_rivincita" target="_blank" rel="noopener noreferrer">speaking on 1 December</a>, played the whole thing down. He said there was no secret, only the work of a group, and that the club lives day to day with the safety line still in view. It is a studied humility from a man not generally known for it.</p>
+
+    <p>Sunday brings the test the story deserves. <span class="n">Maurizio Sarri</span>, who managed Lazio last season before leaving for Bergamo in June, returns to the Stadio Olimpico with <span class="t">Atalanta</span>. Gattuso's side are favoured.</p>
+
+    <p> Nine days later comes the Rome derby against <span class="t">Roma</span>, who sit two points behind and are themselves unbeaten under Gian Piero Gasperini. On 22 December, Lazio meet <span class="t">Inter Milan</span> <a href="https://www.sportal.it/calcio/lazio-ecco-il-calendario-di-dicembre-4-partite.html" target="_blank" rel="noopener noreferrer">in the Supercoppa Italiana final</a>. December will tell us whether this is a season or a moment.</p>
+  </section>
+
+  
+  <section class="sec-head rule-sec" id="transfer-news" data-toc="Transfer News">
+    <h2 class="sec">Transfer News</h2>
+
+    <h3 class="art">Agents Circle Old Trafford As United Prepare A Panic Window</h3>
+    <p class="dek">Three strikers offered, a left-back hunt running in parallel, and a recruitment chief who took the job three days ago. United will be January's most visible buyer, and that is exactly the problem.</p>
+
+    <p>Fabrizio Romano, <a href="https://www.teamtalk.com/manchester-united/man-utd-spain-star-reaches-decision-joining-romano-ineos-offered-three-strikers" target="_blank" rel="noopener noreferrer">speaking on his YouTube channel on Friday</a>, confirmed that <span class="t">Manchester United</span> have been offered three forwards ahead of the winter window. The most concrete is <span class="n">Roberto Fernandez</span>, the <span class="t">Espanyol</span> striker with seven goals in fourteen La Liga appearances this season. Romano reported that the Spain international was proposed to United by his representatives and "would love" to join, even with the club in nineteenth place.</p>
+
+    <p>Romano was careful about the mechanics. His framing was that this is the moment before a window when agents move, that United are known to need players, and that Fernandez being offered is not the same as United pursuing him. Certainty tier: concrete offer from the player's side, no negotiation under way.</p>
+
+    <h4 class="sub">Richarlison and Balogun are the other two</h4>
+
+    <p>The second name is <span class="n">Richarlison</span>. Romano reported that the Brazilian will leave <span class="t">Tottenham Hotspur</span> in January "for sure", describing the relationship as broken, and that he has been proposed to United. TEAMtalk reported on 2 December that <span class="t">Crystal Palace</span> and <span class="t">Sunderland</span> are also pushing hard for him, which would turn a straightforward exit into a three-way scrap among clubs in or near the bottom five.</p>
+
+    <p>The third is <span class="n">Folarin Balogun</span>, whom Pochettino knows well from the United States national team. The <span class="t">AS Monaco</span> forward's position in the principality has been awkward since a deadline-day episode involving <span class="t">Everton</span>. Romano framed Balogun as a player who will be proposed rather than one United have chased, and said any decision is both technical and financial.</p>
+
+    <p>Pochettino will be part of the decision, Romano said, on each name individually. United are expected to make around three signings: a striker, a centre-back and a left-back, "based on opportunities". On the left-back brief, TEAMtalk has reported United asking about <span class="n">Archie Brown</span>'s release clause, reported at 23 million euros, with <span class="t">RB Leipzig</span>'s <span class="n">David Raum</span> also tracked since Wilcox's exit. None of it has advanced past interest.</p>
+
+    <h3 class="art">Kane's Ankle Has Rewritten Bayern's Winter</h3>
+    <p class="dek">A torn syndesmotic ligament, surgery, and a return date of March. Munich have spent the week being linked to everyone from a 22-year-old at Club Brugge to a 38-year-old in Chicago.</p>
+
+    <p><span class="n">Harry Kane</span> was withdrawn after twenty minutes of <span class="t">Bayern Munich</span>'s 1-1 draw with <span class="t">1. FC Koln</span> on 20 November with what the club confirmed as a torn syndesmotic ligament in his left ankle. He had surgery.</p>
+
+    <p>Head coach <span class="n">Vincent Kompany</span>, <a href="https://www.bundesliga.com/en/bundesliga/news/vincent-kompany-bayern-munich-harry-kane-injury-return-neuer-musiala-40232" target="_blank" rel="noopener noreferrer">in an update published by Bundesliga.com on 3 December</a>, gave an expected return date of March 2027.</p>
+
+    <p>Kane is the reigning Ballon d'Or winner. Bayern are second in the Bundesliga, a point behind Dortmund, and they are now without their centre-forward for the decisive third of the season.</p>
+
+    <h4 class="sub">Tresoldi is the name that keeps coming back</h4>
+
+    <p>Sky's <span class="n">Florian Plettenberg</span>, alongside reporting in Kicker and Bild, has <span class="t">Club Brugge</span> striker <span class="n">Nicolo Tresoldi</span> as Bayern's preferred target. The Bild podcast Bayern Insider reported that club officials want a long-term addition capable of eventually succeeding Kane rather than a stopgap, and Plettenberg said Bayern are working on the 22-year-old and would move seriously if he becomes available in January. Certainty tier: concrete interest, no bid.</p>
+
+    <p>Two alternatives have been explicitly knocked down. Plettenberg wrote on 1 December that links to <span class="t">Marseille</span>'s <span class="n">Amine Gouiri</span> are "wide of the mark" and that sporting director <span class="n">Max Eberl</span> is focused elsewhere, which clears Tottenham's path to a forward who has scored five and assisted three in his last six league appearances.</p>
+
+    <p>And the recurring <span class="n">Robert Lewandowski</span> story, a two-month loan back from <span class="t">Chicago Fire</span> floated by former Bayern player Andreas Herzog, was dismissed by Plettenberg as baseless.</p>
+
+    <p>The more interesting thread runs to Merseyside. Plettenberg has reported that Bayern's pursuit of <span class="t">Liverpool</span> teenager <span class="n">Rio Ngumoha</span> collapsed in the summer despite Eberl and Christoph Freund arranging a video call between the player and Kompany, and that Ngumoha remains at the top of their list with a January attempt under consideration.</p>
+
+    <p> Munich understand Liverpool want to extend him. This is the signal to watch: a club that needs a forward now, chasing a player whose contract leverage is the actual prize.</p>
+
+    <h3 class="art">Barcelona Want A Left-Footed Centre-Back, And Someone Has To Leave First</h3>
+    <p class="dek">Deco said on Friday there will be no January signing without an exit. Moretto has the brief. Kounde and Balde are the names on the other side of the ledger.</p>
+
+    <p><span class="t">Barcelona</span> lead La Liga by six points and have spent the week shopping for defenders anyway. <span class="n">Matteo Moretto</span>, speaking on Radio MARCA, <a href="https://tribuna.com/en/news/2026-11-28-barcelona-target-experienced-leftfooted-centreback-with-winning-mentality-marca/" target="_blank" rel="noopener noreferrer">said the January priority should be an experienced left-footed centre-back</a>, and that he had been told the club want a defender with leadership and a winning mentality rather than simply another body.</p>
+
+    <p>Sporting director <span class="n">Deco</span> was reported on Friday as saying Barcelona will not sign anyone in January without departures first. Moretto had already named the two players on that list: Barcelona will listen to offers for <span class="n">Jules Kounde</span> and <span class="n">Alejandro Balde</span>, and one or even both could go. He separately ruled out any January move for <span class="t">Tottenham Hotspur</span> right-back <span class="n">Pedro Porro</span>.</p>
+
+    <p>Two names have surfaced as targets. Moretto confirmed Barcelona are monitoring <span class="t">Real Betis</span> centre-back <span class="n">Natan</span>, while noting Betis consider him too important to sell in January and would prefer a summer sale, with Premier League clubs also circling.</p>
+
+    <p>Separately, Ekrem Konur reported that Barcelona scouted <span class="t">Bayer Leverkusen</span> defender <span class="n">Jarell Quansah</span> in recent European fixtures, with six Premier League clubs said to be monitoring. Both sit at the monitoring tier. Neither is a negotiation.</p>
+
+    <h3 class="art">Endrick Has Told Real Madrid He Wants Milan</h3>
+    <p class="dek">A 20-year-old Brazilian with a Mourinho problem and a Serie A solution.</p>
+
+    <p>La Gazzetta dello Sport reported on Friday that <span class="n">Endrick</span> has informed <span class="t">Real Madrid</span> and <span class="n">Jose Mourinho</span> that he wants to join <span class="t">AC Milan</span> in the winter window. ESPN Brasil reported that the forward has told the club he intends to leave in January, and Romano has reported that Endrick has decided to sign for Milan if Madrid permit the move.</p>
+
+    <p>The obstacle is Madrid's willingness, not the player's. Endrick has struggled for minutes in a forward line that also contains Rodrygo and Arda Guler, and Mourinho's rotation has not favoured him. Milan, now coached by <span class="n">Ruben Amorim</span>, sit fourth in Serie A on 30 points. Certainty tier: player decision made, club permission outstanding. No fee has been reported.</p>
+
+    <h3 class="art">The Rumour Mill</h3>
+    <p class="dek">Van Dijk's free agency, a Bayern defender Madrid like, a striker Napoli and Valencia both want, and the date PSG have circled in the calendar.</p>
+
+    <p><strong>Virgil van Dijk, Liverpool.</strong> The week's noisiest saga. Diario AS journalist <span class="n">Edu Burgos</span> reported on 1 December that <span class="n">Virgil van Dijk</span>, out of contract on 30 June 2027, has been offered to <span class="t">Barcelona</span> and that the trend is toward non-renewal.</p>
+
+    <p><a href="https://www.teamtalk.com/liverpool/virgil-van-dijk-liverpool-barcelona-fabrizio-romano-transfer-update" target="_blank" rel="noopener noreferrer">Romano responded flatly</a>: he can guarantee Van Dijk will not be offered to Barcelona or any other European club until the player decides his own future, and as of today the 35-year-old has not decided whether to continue at Anfield.</p>
+
+    <p>Romano added that Van Dijk is telling friends he believes he is still one of the best centre-backs in the world and wants to stay in competitive football.</p>
+
+    <p>Separately, Romano told Italian outlets that <span class="t">AC Milan</span> are monitoring, with Gerry Cardinale open to a signing of that calibre and a package including bonuses that could exceed 20 million euros gross per season. Certainty: no agreement, no decision, two competing reports.</p>
+
+    <p><strong>Dayot Upamecano, Bayern Munich.</strong> Plettenberg reported on Sky Sport Germany that <span class="t">Real Madrid</span> are among several clubs interested in the defender, valued in reports at around 65 million euros. Monitoring tier.</p>
+
+    <p><strong>Tammy Abraham, Aston Villa.</strong> TEAMtalk reported on Friday that two suitors are in contact after <span class="n">Unai Emery</span> green-lit an exit, with <span class="t">Napoli</span> and <span class="t">Valencia</span> named in the frame. Early stage.</p>
+
+    <p><strong>Alejandro Garnacho.</strong> Romano reported contact made over the Argentine's next move, with Chelsea in talks and Villa hopeful of a solution. No club has confirmed anything.</p>
+
+    <p><strong>PSG's circled date.</strong> <a href="https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-la-direction-parisienne-a-cible-un-profil-bien-precis-pour-le-prochain-mercato-hivernal-547639.html" target="_blank" rel="noopener noreferrer">L'Equipe reported</a> that <span class="t">Paris Saint-Germain</span>, stripped of <span class="n">Khvicha Kvaratskhelia</span> and <span class="n">Desire Doue</span> to serious injuries, have identified Wednesday 27 January 2027, the final day of the Champions League league phase, as a strategic moment to buy.</p>
+
+    <p>The thinking is to wait for a club eliminated from Europe to become a seller. The profile sought is young, versatile and already experienced at the top level. Sporting adviser <span class="n">Luis Campos</span> is leading the search while dealing with a personal health matter.</p>
+
+    <p><strong>Lyon under the DNCG.</strong> L'Equipe, relayed by Foot Mercato, reported that <span class="t">Lyon</span> hope to make one or two sales in January to generate liquidity under the French financial regulator's supervision. New coach <span class="n">Carlos Vicens</span>, appointed on 9 November after Paulo Fonseca resigned, must keep Lyon in the European places while the squad is thinned. AC Milan are reported to want <span class="n">Zachary Athekame</span> back as early as January.</p>
+
+    <p><strong>Trey Nyoni, Liverpool.</strong> Confirmed. Liverpool announced that the 19-year-old has signed a new long-term contract, reported by The Guardian as a six-year deal. Romano had reported a verbal agreement on Friday morning, noting Nyoni has Andoni Iraola's full trust. He started Wednesday's win over Sunderland.</p>
+
+    <p><strong>Giovanni Leoni, Liverpool.</strong> Ruled out. Romano said on 2 December that Liverpool will reject all January bids for the defender despite reported interest from Juventus, Milan and Inter.</p>
+  </section>
+
+  
+  <section class="sec-head rule-sec" id="around-the-leagues" data-toc="Around the Leagues">
+    <h2 class="sec">Around the Leagues</h2>
+
+    <h3 class="art">Premier League</h3>
+
+    <h4 class="sub">A midweek round that moved almost nothing at the top</h4>
+
+    <p>Matchweek 13 was played across Tuesday to Thursday and the leading pack came through largely intact. <span class="t">Liverpool</span> beat <span class="t">Sunderland</span> <a href="https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose" target="_blank" rel="noopener noreferrer">2-1 at Anfield with a stoppage-time winner</a> from <span class="n">Bradley Barcola</span>, after <span class="n">Florian Wirtz</span>'s opener had been followed by the same second-half drift that cost them points at Everton on Sunday.</p>
+
+    <p><span class="t">Manchester City</span> beat <span class="t">Leeds United</span> 2-0. <span class="t">Chelsea</span> came from behind to beat <span class="t">Crystal Palace</span> 2-1, <span class="n">Levi Colwill</span> equalising in the 95th minute and <span class="n">Estevao</span> winning it barely a hundred seconds later, a result that eased very real pressure on <span class="n">Xabi Alonso</span> after four defeats in five.</p>
+
+    <p>Elsewhere, <span class="t">Newcastle United</span> beat Manchester United 2-1, <span class="t">Aston Villa</span> beat <span class="t">Everton</span> 2-1, <span class="t">Bournemouth</span> drew 0-0 with <span class="t">Brighton</span>, <span class="t">Hull City</span> drew 1-1 with <span class="t">Nottingham Forest</span>, <span class="t">Coventry City</span> beat <span class="t">Ipswich Town</span> 2-0 on Tuesday, and <span class="t">Tottenham Hotspur</span> drew 1-1 with <span class="t">Fulham</span> on Thursday. The table at the top reads 30 points, then 26 for Manchester City, 25 for Liverpool, 23 for Brighton and 22 for Bournemouth.</p>
+
+    <h4 class="sub">The weekend's three real questions</h4>
+
+    <p>Chelsea host Liverpool at lunchtime on Saturday in a fixture carrying an unusual personal weight. <span class="n">Andoni Iraola</span> and Xabi Alonso are childhood friends from the Basque Country, both arrived at their clubs this summer, and only one of them currently looks settled.</p>
+
+    <p>Iraola has not lost a Premier League away match in all of 2026, a run of sixteen games spanning his time at Bournemouth and Liverpool. Alonso faces his former club having described speculation about his position as "more paper talk than real talk".</p>
+
+    <p><a href="https://www.sportsmole.co.uk/football/chelsea/preview/chelsea-vs-liverpool-prediction-team-news-lineups_610396.html" target="_blank" rel="noopener noreferrer">Chelsea confirmed</a> <span class="n">Jamie Gittens</span> is fit; <span class="n">Joao Pedro</span> is not ready and <span class="n">Aaron Anselmino</span> is out "for a while" after a training injury.</p>
+
+    <p>At the Gtech on Saturday evening, sixth plays second: <span class="t">Brentford</span>, unbeaten in nine of thirteen and with a goal difference of plus thirteen, against a Manchester City side four points off the lead.</p>
+
+    <p><span class="n">Enzo Maresca</span>, in his first season after <span class="n">Pep Guardiola</span>'s resignation, told ESPN this week that players short of minutes could understandably ask to leave in January, naming nobody; ESPN identified <span class="n">Rayan Ait-Nouri</span> and <span class="n">Rico Lewis</span> as the squad members whose chances have been limited.</p>
+
+    <p>And on Sunday the Tyne-Wear derby returns to St James' Park for the first time this season. Newcastle, ninth and with back-to-back wins, have not beaten Sunderland in the league since August 2011 and are unbeaten in their last three against sides above them.</p>
+
+    <p>Sunderland are eighteenth with two wins from thirteen and are without captain <span class="n">Granit Xhaka</span>, who has a calf injury. <span class="n">Matthias Jaissle</span> <a href="https://www.sportsmole.co.uk/football/newcastle-united/tyne-wear-derby/news/jaissle-talks-up-special-tyne-wear-derby-as-newcastle-aim-to-end-16-year-streak-vs-sunderland_610550.html" target="_blank" rel="noopener noreferrer">will wait on</a> <span class="n">Joelinton</span>. Sunderland won both meetings last season and are unbeaten in eleven league derbies. <span class="n">Harvey Barnes</span> has scored in three consecutive Premier League appearances.</p>
+
+    <h3 class="art">La Liga</h3>
+
+    <p>Barcelona beat <span class="t">Atletico Madrid</span> <a href="https://www.dawn.com/news/2048705/la-liga-leaders-barcelona-beat-atletico-to-go-six-points-clear-real-madrid-bounce-back" target="_blank" rel="noopener noreferrer">2-1 at Camp Nou on Wednesday</a> through <span class="n">Raphinha</span> and <span class="n">Lamine Yamal</span>, with <span class="n">Jonathan David</span> replying late for Diego Simeone's side. It moved Hansi Flick's team to 42 points from fifteen games, six clear of Real Madrid and eight clear of Atletico, with a record of fourteen wins and one defeat.</p>
+
+    <p>The cost was severe. Yamal was withdrawn with a hamstring problem and Barcelona confirmed on Thursday that tests showed a mild right hamstring injury. He is expected to miss the rest of 2026 and return in January, which rules him out of Saturday's visit of <span class="t">Celta Vigo</span>, Tuesday's Champions League meeting with Manchester City, and the trip to Malaga.</p>
+
+    <p><span class="t">Real Madrid</span> recovered from a 2-1 home defeat to <span class="t">Deportivo Alaves</span> on Saturday, which ended a ten-match winning run in all competitions, by thrashing <span class="t">Real Sociedad</span> 4-0 in San Sebastian on Wednesday with all four goals coming after the interval.</p>
+
+    <p><span class="n">Arda Guler</span> supplied two assists and a decisive free-kick in the absence of the suspended <span class="n">Jude Bellingham</span>, whose appeal against a dismissal for simulation was rejected. Jose Mourinho's side host nothing this weekend; they travel to <span class="t">Athletic Club</span> on Sunday.</p>
+
+    <div class="box-plain">
+      <h3>La Liga, top five</h3>
+      <div class="tscroll" tabindex="0" role="group" aria-label="League table"><table class="mini">
+        <thead><tr><th class="l" scope="col">&nbsp;</th><th class="l" scope="col">Club</th><th scope="col">P</th><th scope="col">GD</th><th scope="col">Pts</th></tr></thead>
+        <tbody>
+          <tr><td class="pos">1</td><td class="l">Barcelona</td><td>15</td><td>+41</td><td>42</td></tr>
+          <tr><td class="pos">2</td><td class="l">Real Madrid</td><td>15</td><td>+25</td><td>36</td></tr>
+          <tr><td class="pos">3</td><td class="l">Atletico Madrid</td><td>15</td><td>+16</td><td>34</td></tr>
+          <tr><td class="pos">4</td><td class="l">Real Betis</td><td>14</td><td>+4</td><td>27</td></tr>
+          <tr><td class="pos">5</td><td class="l">Sevilla</td><td>14</td><td>0</td><td>22</td></tr>
+        </tbody>
+      </table></div>
+      <p class="cap">Barcelona lead on 42 points from fifteen games, six clear of Real Madrid on 36 and eight clear of Atletico Madrid on 34. Real Betis have 27 and Sevilla 22.</p>
+    </div>
+
+
+    <h3 class="art">Bundesliga</h3>
+
+    <p>Two points separate first from fifth after eleven matchdays, which <a href="https://www.bundesliga.com/en/bundesliga/table" target="_blank" rel="noopener noreferrer">the league's own website</a> is calling the tightest title picture it has had in years. <span class="t">Borussia Dortmund</span> lead on 24, <span class="t">Bayern Munich</span> and <span class="t">SC Freiburg</span> have 23, and <span class="t">RB Leipzig</span> and <span class="t">Bayer Leverkusen</span> have 22.</p>
+
+    <p>Bayern remain the only unbeaten side, with six wins and five draws and a goal difference of plus twenty, but they have drawn five of eleven and are now without Kane until March, plus <span class="n">Jamal Musiala</span>, <span class="n">Manuel Neuer</span> and <span class="n">Michael Olise</span> at various stages of recovery.</p>
+
+    <p>The weekend's event is the Revierderby. <span class="t">Schalke 04</span>, promoted in the summer under Miron Muslic, host Dortmund on Sunday at the Veltins-Arena in the first meeting between the clubs in more than three and a half years.</p>
+
+    <p>Schalke are sixteenth on seven points, on an eight-match winless run and coming off a 1-8 defeat at Paderborn. Dortmund, beaten 2-1 at Leverkusen last weekend, are the favourites. <span class="n">Niko Kovac</span> <a href="https://www.bvb.de/de/en/news/news-overview/news.html/2026/12/4/Local-Derby-at-Schalke-Everyone-Will-Be-Motivated-to-the-Tips-of-Their-Fingers.html" target="_blank" rel="noopener noreferrer">called the fixture "something special"</a> and said every player is aware of it. It is the 101st Bundesliga Revierderby; Dortmund hold a 37-32 edge with 31 draws.</p>
+
+    <div class="box-plain">
+      <h3>Bundesliga, top five plus Schalke</h3>
+      <div class="tscroll" tabindex="0" role="group" aria-label="League table"><table class="mini">
+        <thead><tr><th class="l" scope="col">&nbsp;</th><th class="l" scope="col">Club</th><th scope="col">P</th><th scope="col">GD</th><th scope="col">Pts</th></tr></thead>
+        <tbody>
+          <tr><td class="pos">1</td><td class="l">Dortmund</td><td>11</td><td>+9</td><td>24</td></tr>
+          <tr><td class="pos">2</td><td class="l">Bayern Munich</td><td>11</td><td>+20</td><td>23</td></tr>
+          <tr><td class="pos">3</td><td class="l">Freiburg</td><td>11</td><td>+11</td><td>23</td></tr>
+          <tr><td class="pos">4</td><td class="l">RB Leipzig</td><td>11</td><td>+18</td><td>22</td></tr>
+          <tr><td class="pos">5</td><td class="l">Leverkusen</td><td>11</td><td>+8</td><td>22</td></tr>
+          <tr class="hi"><td class="pos">16</td><td class="l">Schalke 04</td><td>11</td><td>&nbsp;</td><td>7</td></tr>
+        </tbody>
+      </table></div>
+      <p class="cap">Two points cover the top five after eleven matchdays: Dortmund 24, Bayern 23, Freiburg 23, Leipzig 22, Leverkusen 22. Schalke, Sunday's derby hosts, are 16th on 7.</p>
+    </div>
+
+
+    <h3 class="art">Serie A</h3>
+
+    <p>The top of the table is the most crowded it has been in years: Lazio 35, <span class="t">Roma</span> 33, <span class="t">Inter Milan</span> 32, <span class="t">AC Milan</span> 30, <span class="t">Como</span> 29. Lazio and Roma are both unbeaten. Como, coached by <span class="n">Cesc Fabregas</span>, are third in the Champions League league phase on twelve points and this week saw their manager inducted into the Premier League Hall of Fame.</p>
+
+    <p>Behind them, the two clubs who defined the last three seasons are struggling. <span class="t">Juventus</span> are seventh on 21 points and <span class="t">Napoli</span> eighth on 19, with <span class="n">Massimiliano Allegri</span> having replaced Antonio Conte in Naples in July and <span class="n">Ruben Amorim</span> having taken over at Milan in June. Matchweek 14 opened on Friday night with Bologna against Gasperini's Roma and runs through to Monday.</p>
+
+    <div class="box-plain">
+      <h3>Serie A, top five plus Juventus</h3>
+      <div class="tscroll" tabindex="0" role="group" aria-label="League table"><table class="mini">
+        <thead><tr><th class="l" scope="col">&nbsp;</th><th class="l" scope="col">Club</th><th scope="col">P</th><th scope="col">GD</th><th scope="col">Pts</th></tr></thead>
+        <tbody>
+          <tr><td class="pos">1</td><td class="l">Lazio</td><td>13</td><td>+20</td><td>35</td></tr>
+          <tr><td class="pos">2</td><td class="l">Roma</td><td>13</td><td>+29</td><td>33</td></tr>
+          <tr><td class="pos">3</td><td class="l">Inter Milan</td><td>13</td><td>+19</td><td>32</td></tr>
+          <tr><td class="pos">4</td><td class="l">AC Milan</td><td>13</td><td>+15</td><td>30</td></tr>
+          <tr><td class="pos">5</td><td class="l">Como</td><td>13</td><td>+13</td><td>29</td></tr>
+          <tr class="hi"><td class="pos">7</td><td class="l">Juventus</td><td>13</td><td>+4</td><td>21</td></tr>
+        </tbody>
+      </table></div>
+      <p class="cap">Lazio lead on 35 points, Roma have 33, Inter 32, Milan 30 and Como 29. Juventus are seventh on 21. Lazio and Roma are both unbeaten.</p>
+    </div>
+
+
+    <h3 class="art">Ligue 1</h3>
+
+    <p><span class="t">Paris Saint-Germain</span> went to Toulouse on Friday night chasing a tenth consecutive Ligue 1 win. <a href="https://www.psg.fr/en/content/the-schedule-for-matchday-13-of-ligue-1-toulouse-fc-v-paris-saint-germain-20262027" target="_blank" rel="noopener noreferrer">They lead on 29 points from twelve matches</a>, six ahead of <span class="t">Paris FC</span>, and are unbeaten in their last fourteen across all competitions. They are also the only club in Europe's big five leagues to have scored in every league match played in 2026, 66 goals in 30 games.</p>
+
+    <p>Behind them the season is genuinely open. Paris FC are second on 23, <span class="t">Marseille</span> third on 21, with Brest and Lille on 21 and <span class="t">Lyon</span> and <span class="t">Monaco</span> on 20. Marseille host Nice on Sunday evening with <span class="n">Amine Gouiri</span> in the form of his career; Lyon, under new coach Carlos Vicens and the eye of the DNCG, travel to Troyes.</p>
+
+    <h3 class="art">MLS</h3>
+
+    <p>The conference semifinals arrive this weekend as single-elimination matches, and the bracket has been gutted of its favourites. Supporters' Shield winners <span class="t">Nashville SC</span> were swept in Round One. So were defending champions <span class="t">Inter Miami</span>, eliminated by <span class="t">Columbus Crew</span>.</p>
+
+    <p>Three winner-take-all Game 3s on Wednesday 2 December completed the field: <span class="t">New England Revolution</span> beat <span class="t">Philadelphia Union</span> 2-1 on an 89th-minute <span class="n">Carles Gil</span> free-kick, <span class="t">St. Louis City</span> edged <span class="t">LAFC</span> <a href="https://www.espn.com/soccer/report/_/gameId/401933715" target="_blank" rel="noopener noreferrer">1-0 through</a> <span class="n">Alexandru Matan</span> to reach a Western Conference semifinal for the first time, and <span class="t">San Jose Earthquakes</span> beat <span class="t">Houston Dynamo</span> 3-1 with a <span class="n">Preston Judd</span> brace.</p>
+
+    <p><a href="https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-semifinals" target="_blank" rel="noopener noreferrer">That leaves New England against Columbus on Saturday</a>, Charlotte FC against FC Cincinnati and FC Dallas against St. Louis on Sunday, and top seeds <span class="t">Vancouver Whitecaps</span> hosting San Jose on Sunday evening. Conference finals are 11 and 12 December; MLS Cup is Friday 18 December, the last December final before the league moves to a summer-to-spring calendar in 2027.</p>
+  </section>
+
+  
+  <section class="sec-head rule-sec" id="numbers-of-the-week" data-toc="Numbers of the Week">
+    <h2 class="sec">Numbers of the Week</h2>
+    <div class="box-tint">
+      <h3>Four figures that framed the week</h3>
+      <div class="nums">
+        <div class="num">
+          <div class="fig">105</div>
+          <p>Years since a Manchester United manager last lost his first three league matches. John Chapman, November 1921.</p>
+        </div>
+        <div class="num">
+          <div class="fig">35</div>
+          <p>Lazio's points after thirteen Serie A games. Only Juventus and Napoli had ever managed that many at this stage.</p>
+        </div>
+        <div class="num">
+          <div class="fig">2</div>
+          <p>Points between first and fifth in the Bundesliga after eleven matchdays. Dortmund 24, Bayern 23, Freiburg 23, Leipzig 22, Leverkusen 22.</p>
+        </div>
+        <div class="num">
+          <div class="fig">66</div>
+          <p>Ligue 1 goals PSG have scored across all thirty league matches they have played in calendar year 2026, having scored in every one.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="sec-head rule-sec" id="in-brief" data-toc="In Brief">
+    <h2 class="sec">In Brief</h2>
+    <ul class="brief">
+      <li><b>Fabregas enters the Hall of Fame.</b> Cesc Fabregas was voted into the Premier League Hall of Fame by its 26 existing members, days after Sol Campbell. He made 350 appearances, scored 50 goals and registered 111 assists, third on the all-time list. He is now head coach of Como.</li>
+      <li><b>Haaland reaches the all-time top twenty.</b> Erling Haaland's goal against Leeds took him to 123 Premier League goals, making him the fastest player to enter the competition's all-time top twenty scorers, and second on Manchester City's own list. He leads this season's <a href="https://www.premierleague.com/en/news/4737300/premier-league-top-scorers-golden-boot-race-2026-27" target="_blank" rel="noopener noreferrer">Golden Boot race on eleven</a>.</li>
+      <li><b>Forest prepare a referee complaint.</b> Sky Sports News reported that Nottingham Forest want explanations from Pro Ref for three first-half decisions in Wednesday's 1-1 draw at Hull, including a challenge they believe warranted a red card and the award of Hull's penalty. Ryan Yates scored for Forest, Oli McBurnie equalised from the spot.</li>
+      <li><b>Arteta rules out a Dowman loan.</b> Mikel Arteta said there are no plans for Max Dowman, who turns 17 on New Year's Eve, to leave on loan in January despite reported interest from Championship clubs.</li>
+      <li><b>Bellingham's appeal fails.</b> Jude Bellingham's appeal against a dismissal for simulation was rejected, ruling him out of Real Madrid's 4-0 win at Real Sociedad.</li>
+      <li><b>Liverpool keep Araujo under review.</b> Liverpool are pleased with Ronald Araujo's performances since arriving on loan from Barcelona but have postponed any decision on a permanent move until the end of the season.</li>
+      <li><b><a href="https://www.bundesliga.com/en/bundesliga/news/2026-27-dfb-cup-live-fixtures-results-draws-bayern-munich-dortmund-37709" target="_blank" rel="noopener noreferrer">DFB-Pokal quarter-final draw on 13 December.</a></b> Bayern Munich, Borussia Dortmund, RB Leipzig, Stuttgart, Freiburg, Eintracht Frankfurt, Augsburg, Holstein Kiel and Darmstadt are among the clubs through the last sixteen.</li>
+      <li><b>Lazio have a trophy in sight.</b> Gattuso's side face Inter Milan in the Supercoppa Italiana final on 22 December, with the Rome derby against Roma on 13 December in between.</li>
+    </ul>
+  </section>
+
+  
+  <section class="sec-head rule-sec" id="what-to-watch" data-toc="What to Watch">
+    <h2 class="sec">What to Watch</h2>
+    <p class="dek">All kickoff times converted to Pacific. Europe is eight or nine hours ahead, so most of this is breakfast viewing.</p>
+
+    <h4 class="sub">Saturday 5 December</h4>
+    <ul class="fix">
+      <li><span class="m">Chelsea v Liverpool <span class="comp">Premier League</span></span><span class="k">4:30am PT</span></li>
+      <li><span class="m">Racing Santander v Deportivo <span class="comp">La Liga</span></span><span class="k">5:00am PT</span></li>
+      <li><span class="m">Monza v Como <span class="comp">Serie A</span></span><span class="k">6:00am PT</span></li>
+      <li><span class="m">Leipzig v Mainz, Leverkusen v Gladbach, Freiburg v Hoffenheim, Augsburg v Koln, Union Berlin v HSV <span class="comp">Bundesliga</span></span><span class="k">6:30am PT</span></li>
+      <li><span class="m">Manchester United v Coventry City <span class="comp">Premier League</span></span><span class="k">7:00am PT</span></li>
+      <li><span class="m">Leeds v Ipswich, Aston Villa v Crystal Palace, Bournemouth v Hull City <span class="comp">Premier League</span></span><span class="k">7:00am PT</span></li>
+      <li><span class="m">Rayo Vallecano v Levante <span class="comp">La Liga</span></span><span class="k">7:15am PT</span></li>
+      <li><span class="m">Frosinone v Inter Milan <span class="comp">Serie A</span></span><span class="k">9:00am PT</span></li>
+      <li><span class="m">Nottingham Forest v Brighton <span class="comp">Premier League</span></span><span class="k">9:30am PT</span></li>
+      <li><span class="m">Villarreal v Real Sociedad <span class="comp">La Liga</span></span><span class="k">9:30am PT</span></li>
+      <li><span class="m">Eintracht Frankfurt v Werder Bremen <span class="comp">Bundesliga</span></span><span class="k">9:30am PT</span></li>
+      <li><span class="m">Napoli v Lecce <span class="comp">Serie A</span></span><span class="k">11:45am PT</span></li>
+      <li><span class="m">Monaco v Angers, Lens v Le Havre, Paris FC v Le Mans <span class="comp">Ligue 1</span></span><span class="k">11:45am PT</span></li>
+      <li><span class="m">Brentford v Manchester City <span class="comp">Premier League</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">Barcelona v Celta Vigo <span class="comp">La Liga</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">New England Revolution v Columbus Crew <span class="comp">MLS conference semifinal</span></span><span class="k">4:30pm PT</span></li>
+    </ul>
+
+    <h4 class="sub">Sunday 6 December</h4>
+    <ul class="fix">
+      <li><span class="m">Genoa v Torino <span class="comp">Serie A</span></span><span class="k">3:30am PT</span></li>
+      <li><span class="m">Newcastle United v Sunderland <span class="comp">Premier League</span></span><span class="k">6:00am PT</span></li>
+      <li><span class="m">Everton v Fulham <span class="comp">Premier League</span></span><span class="k">6:00am PT</span></li>
+      <li><span class="m">Lazio v Atalanta <span class="comp">Serie A</span></span><span class="k">6:00am PT</span></li>
+      <li><span class="m">Troyes v Lyon <span class="comp">Ligue 1</span></span><span class="k">6:00am PT</span></li>
+      <li><span class="m">Schalke 04 v Borussia Dortmund <span class="comp">Bundesliga</span></span><span class="k">6:30am PT</span></li>
+      <li><span class="m">Athletic Club v Real Madrid <span class="comp">La Liga</span></span><span class="k">7:15am PT</span></li>
+      <li><span class="m">Rennes v Brest <span class="comp">Ligue 1</span></span><span class="k">8:15am PT</span></li>
+      <li><span class="m">Tottenham Hotspur v Arsenal <span class="comp">Premier League</span></span><span class="k">8:30am PT</span></li>
+      <li><span class="m">Elversberg v Stuttgart <span class="comp">Bundesliga</span></span><span class="k">8:30am PT</span></li>
+      <li><span class="m">Charlotte FC v FC Cincinnati <span class="comp">MLS conference semifinal</span></span><span class="k">9:00am PT</span></li>
+      <li><span class="m">Juventus v Udinese <span class="comp">Serie A</span></span><span class="k">9:00am PT</span></li>
+      <li><span class="m">AC Milan v Parma <span class="comp">Serie A</span></span><span class="k">11:45am PT</span></li>
+      <li><span class="m">Marseille v Nice <span class="comp">Ligue 1</span></span><span class="k">11:45am PT</span></li>
+      <li><span class="m">Atletico Madrid v Real Betis <span class="comp">La Liga</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">FC Dallas v St. Louis City <span class="comp">MLS conference semifinal</span></span><span class="k">12:30pm PT</span></li>
+      <li><span class="m">Vancouver Whitecaps v San Jose Earthquakes <span class="comp">MLS conference semifinal</span></span><span class="k">3:30pm PT</span></li>
+    </ul>
+
+    <h4 class="sub">The coming week</h4>
+    <ul class="fix">
+      <li><span class="m">Venezia v Sassuolo, Fiorentina v Cagliari <span class="comp">Serie A, Monday</span></span><span class="k">9:30am and 11:45am PT</span></li>
+      <li><span class="m">Barcelona v Manchester City <span class="comp">Champions League, Tuesday</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">Aston Villa v Paris Saint-Germain <span class="comp">Champions League, Tuesday</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">Manchester United v RB Leipzig <span class="comp">Champions League, Tuesday</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">Bayern Munich v Slavia Prague, Napoli v Club Brugge, Roma v Sporting CP <span class="comp">Champions League, Tuesday</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">Liverpool v Porto <span class="comp">Champions League, Wednesday</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">Borussia Dortmund v Inter Milan <span class="comp">Champions League, Wednesday</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">PSV Eindhoven v Atletico Madrid, Stuttgart v Lille, Lens v Bodo/Glimt <span class="comp">Champions League, Wednesday</span></span><span class="k">12:00pm PT</span></li>
+      <li><span class="m">Real Betis v Como <span class="comp">Champions League, Wednesday</span></span><span class="k">9:45am PT</span></li>
+      <li><span class="m">Europa League and Conference League matchday 6 <span class="comp">Thursday</span></span><span class="k">9:45am and 12:00pm PT</span></li>
+      <li><span class="m">MLS conference finals <span class="comp">Friday and Saturday 11-12 December</span></span><span class="k">times to be confirmed</span></li>
+    </ul>
+
+    <div class="box-plain">
+      <h3>Champions League league phase, top of the table</h3>
+      <div class="tscroll" tabindex="0" role="group" aria-label="League table"><table class="mini">
+        <thead><tr><th class="l" scope="col">&nbsp;</th><th class="l" scope="col">Club</th><th scope="col">P</th><th scope="col">GD</th><th scope="col">Pts</th></tr></thead>
+        <tbody>
+          <tr><td class="pos">1</td><td class="l">Real Madrid</td><td>5</td><td>+10</td><td>15</td></tr>
+          <tr><td class="pos">2</td><td class="l">Paris Saint-Germain</td><td>5</td><td>+15</td><td>13</td></tr>
+          <tr><td class="pos">3</td><td class="l">Como</td><td>5</td><td>+14</td><td>12</td></tr>
+          <tr><td class="pos">4</td><td class="l">Barcelona</td><td>5</td><td>+11</td><td>12</td></tr>
+          <tr><td class="pos">5</td><td class="l">Liverpool</td><td>5</td><td>+7</td><td>12</td></tr>
+          <tr><td class="pos">6</td><td class="l">Real Betis</td><td>5</td><td>+4</td><td>12</td></tr>
+          <tr class="hi"><td class="pos">19</td><td class="l">Manchester United</td><td>5</td><td>0</td><td>7</td></tr>
+        </tbody>
+      </table></div>
+      <p class="cap">After five of eight matchdays. Real Madrid lead with a maximum 15 points, PSG have 13, and Como, Barcelona, Liverpool and Real Betis are level on 12. Manchester United sit 19th on 7. The top eight go straight to the round of 16; ninth to 24th enter the knockout play-offs.</p>
+    </div>
+  </section>
+
+  </main>
+
+  
+  <aside class="side" aria-label="League tables and charts">
+    <div class="card">
+      <h3>Premier League</h3>
+      <div class="tscroll" tabindex="0" role="group" aria-label="League table"><table class="mini">
+        <thead><tr><th class="l" scope="col">&nbsp;</th><th class="l" scope="col">Club</th><th scope="col">P</th><th scope="col">GD</th><th scope="col">Pts</th></tr></thead>
+        <tbody>
+          <tr><td class="pos">1</td><td class="l">Arsenal</td><td>13</td><td>+10</td><td>30</td></tr>
+          <tr><td class="pos">2</td><td class="l">Man City</td><td>13</td><td>+10</td><td>26</td></tr>
+          <tr><td class="pos">3</td><td class="l">Liverpool</td><td>13</td><td>+9</td><td>25</td></tr>
+          <tr><td class="pos">4</td><td class="l">Brighton</td><td>13</td><td>+16</td><td>23</td></tr>
+          <tr><td class="pos">5</td><td class="l">Bournemouth</td><td>13</td><td>+5</td><td>22</td></tr>
+          <tr class="hi"><td class="pos">19</td><td class="l">Man United</td><td>13</td><td>-14</td><td>8</td></tr>
+        </tbody>
+      </table></div>
+      <p class="cap">Top five plus Manchester United after thirteen matches. Arsenal lead on 30 points, Manchester City have 26, Liverpool 25, Brighton 23 and Bournemouth 22. Manchester United are 19th on 8.</p>
+    </div>
+
+    
+    
+    
+    <div class="card">
+      <h3>Where the deals stand</h3>
+      <div class="tscroll" tabindex="0" role="group" aria-label="League table"><table class="mini">
+        <thead><tr><th class="l" scope="col">Player</th><th class="l" scope="col">Stage</th></tr></thead>
+        <tbody>
+          <tr><td class="l">Trey Nyoni</td><td class="l">Official</td></tr>
+          <tr><td class="l">Endrick</td><td class="l">Player decided</td></tr>
+          <tr><td class="l">Richarlison</td><td class="l">Exit agreed</td></tr>
+          <tr><td class="l">Roberto Fernandez</td><td class="l">Offered</td></tr>
+          <tr><td class="l">Nicolo Tresoldi</td><td class="l">Concrete interest</td></tr>
+          <tr><td class="l">Jarell Quansah</td><td class="l">Scouted</td></tr>
+          <tr><td class="l">Virgil van Dijk</td><td class="l">Disputed</td></tr>
+          <tr><td class="l">Giovanni Leoni</td><td class="l">Ruled out</td></tr>
+        </tbody>
+      </table></div>
+      <p class="cap">The window's live threads by how far down the paper trail they have travelled, from an announced contract at the top to a story Fabrizio Romano has knocked down at the bottom.</p>
+    </div>
+
+    <div class="card">
+      <h3>Golden Boot race</h3>
+      <div class="bars">
+        <div class="bar-row"><span class="bar-name">Haaland, Man City</span><span class="bar-track"><span class="bar-fill" style="width:100%"></span></span><span class="bar-val">11</span></div>
+        <div class="bar-row"><span class="bar-name">Isak, Liverpool</span><span class="bar-track"><span class="bar-fill" style="width:64%"></span></span><span class="bar-val">7</span></div>
+        <div class="bar-row"><span class="bar-name">Barry, Everton</span><span class="bar-track"><span class="bar-fill" style="width:55%"></span></span><span class="bar-val">6</span></div>
+        <div class="bar-row"><span class="bar-name">Jackson, Aston Villa</span><span class="bar-track"><span class="bar-fill" style="width:55%"></span></span><span class="bar-val">6</span></div>
+        <div class="bar-row"><span class="bar-name">Calvert-Lewin, Leeds</span><span class="bar-track"><span class="bar-fill" style="width:55%"></span></span><span class="bar-val">6</span></div>
+        <div class="bar-row"><span class="bar-name">Tavernier, Bournemouth</span><span class="bar-track"><span class="bar-fill" style="width:55%"></span></span><span class="bar-val">6</span></div>
+        <div class="bar-row"><span class="bar-name">McBurnie, Hull City</span><span class="bar-track"><span class="bar-fill" style="width:55%"></span></span><span class="bar-val">6</span></div>
+        <div class="bar-row"><span class="bar-name">Barnes, Newcastle</span><span class="bar-track"><span class="bar-fill" style="width:55%"></span></span><span class="bar-val">6</span></div>
+      </div>
+      <p class="cap">Premier League goals in 2026-27 after matchweek 13. Erling Haaland leads on 11, Alexander Isak has 7, and six players are tied on 6: Thierno Barry, Nicolas Jackson, Dominic Calvert-Lewin, Marcus Tavernier, Oliver McBurnie and Harvey Barnes.</p>
+    </div>
+  </aside>
+
+  </div>
+  </div>
+
+  <div class="pad">
+    <div class="feedback rule-thin">
+      <p>Was this edition useful?<br>
+      <a href="mailto:evanagribben@gmail.com?subject=The%20Weekly%20Soccer%20Digest%20feedback%3A%20December%204%2C%202026%3A%20useful&amp;body=Anything%20you%20would%20add%20or%20change%3F%20(optional)">Yes, it was</a>
+      &nbsp;&middot;&nbsp;
+      <a href="mailto:evanagribben@gmail.com?subject=The%20Weekly%20Soccer%20Digest%20feedback%3A%20December%204%2C%202026%3A%20not%20useful&amp;body=Anything%20you%20would%20add%20or%20change%3F%20(optional)">Not really</a></p>
+    </div>
+  </div>
+
+  <footer class="ft">
+    <p>The Weekly Soccer Digest &middot; Friday, December 4, 2026</p>
+    <p>Reporting drawn from the Premier League, LaLiga, Bundesliga, Lega Serie A, Ligue 1 and MLS official channels, UEFA, Reuters, the Associated Press, BBC Sport, The Athletic, Sky Sports, ESPN, Corriere dello Sport, Il Messaggero, L'Equipe, Diario AS, Radio MARCA, La Gazzetta dello Sport, Kicker and Bild, and reporting by Fabrizio Romano, Florian Plettenberg, Matteo Moretto and Laurie Whitwell.</p>
+    <p><a href="https://stoppagetimefc.com/" target="_blank" rel="noopener noreferrer">Follow one club in depth: Stoppage Time has a weekly newsletter for each of fifteen clubs.</a></p>
+    <p class="pt"><a href="https://stoppagetimefc.com/" target="_blank" rel="noopener noreferrer">Part of Stoppage Time</a></p>
+  </footer>
+
+</div>
+</div>
+
+<script>
+(function(){
+  var btn = document.getElementById('toggler');
+  if(!btn) return;
+  var open = true;
+  btn.addEventListener('click', function(){
+    open = !open;
+    var secs = document.querySelectorAll('main#sections > section');
+    for (var i=0;i<secs.length;i++){
+      var heading = secs[i].querySelector('h2.sec');
+      var kids = secs[i].children;
+      for (var j=0;j<kids.length;j++){
+        if (kids[j] !== heading) { kids[j].style.display = open ? '' : 'none'; }
+      }
+    }
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Collapse all' : 'Expand all';
+  });
+})();
+</script>
+</body>
+</html>
