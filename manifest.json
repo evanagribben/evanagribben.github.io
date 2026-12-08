@@ -3,12 +3,36 @@
   "url": "https://evanagribben.github.io",
   "editions": [
     {
+      "slug": "man-united-digest-2026-12-07",
+      "pub": "man-united-digest",
+      "date": "2026-12-07",
+      "title": "Blocked at the gates, United finally win",
+      "dek": "Fans blocked the team bus before United beat Coventry 3-1 for Mauricio Pochettino's first win, but they remain 19th with RB Leipzig next.",
+      "src": "1UdEpAdMIjjbWBuK_94pwMuS08PGFD7Di@2026-12-07T14:06:11.716Z"
+    },
+    {
+      "slug": "man-city-digest-2026-12-07",
+      "pub": "man-city-digest",
+      "date": "2026-12-07",
+      "title": "958 pages, an appeal clock and a regulator at the door",
+      "dek": "The Premier League published its full 958-page ruling against City as the regulator opened suitability checks and the appeal clock ran toward December 24.",
+      "src": "1rQKyf7oVw8rQgBlYrMmth8jNKZbPwJM8@2026-12-07T19:31:51.590Z"
+    },
+    {
       "slug": "liverpool-digest-2026-12-07",
       "pub": "liverpool-digest",
       "date": "2026-12-07",
       "title": "Stamford Bridge laid bare Liverpool's midfield. Porto is the next exam.",
       "dek": "Liverpool lost 3-0 at Chelsea with Barcola sent off; Iraola called it the worst half of the season, and Porto visit Anfield next in the Champions League.",
       "src": "1MtFWgu0fufAcF3ffo9OL0iqhqfJz1FyR@2026-12-07T13:12:10.134Z"
+    },
+    {
+      "slug": "chelsea-digest-2026-12-07",
+      "pub": "chelsea-digest",
+      "date": "2026-12-07",
+      "title": "A late escape, then a statement: how Alonso's Chelsea turned their week around",
+      "dek": "Two stoppage-time goals against Crystal Palace and a 3-0 win over Liverpool lifted Chelsea to seventh and eased the pressure on Xabi Alonso before Manchester City.",
+      "src": "12Cbvbjj5uRyJ47O6uJYF4JMSbViC-poh@2026-12-07T18:43:57.164Z"
     },
     {
       "slug": "soccer-digest-2026-12-04",
