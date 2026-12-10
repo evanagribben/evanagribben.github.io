@@ -3,6 +3,30 @@
   "url": "https://evanagribben.github.io",
   "editions": [
     {
+      "slug": "psg-digest-2026-12-09",
+      "pub": "psg-digest",
+      "date": "2026-12-09",
+      "title": "One shot on target, one point: how PSG escaped Villa Park",
+      "dek": "Willian Pacho's late header rescued a 1-1 draw at Aston Villa on a night Luis Enrique called one of PSG's worst, leaving the top eight still to be won in January.",
+      "src": "1FyAtEqQMR8opT59PaUFgpD8KiExGnH61@2026-12-09T18:41:28.574Z"
+    },
+    {
+      "slug": "dortmund-digest-2026-12-09",
+      "pub": "dortmund-digest",
+      "date": "2026-12-09",
+      "title": "Back on top, out of the cup: Kovac's Dortmund meet Inter at a crossroads",
+      "dek": "Dortmund lead the Bundesliga after a 1-0 derby win at Schalke but were routed 5-2 in the cup at Frankfurt, and now host Inter with a top-eight Champions League place in reach.",
+      "src": "18D83mAtOnetQYeqmMP8pORVMK9Ux25Dl@2026-12-09T14:06:50.786Z"
+    },
+    {
+      "slug": "bayern-digest-2026-12-09",
+      "pub": "bayern-digest",
+      "date": "2026-12-09",
+      "title": "Five at home to Slavia: how Bayern's defence came apart",
+      "dek": "Slavia Prague's 5-3 win in Munich ended a 40-game home run, exposed a fragile Bayern defence and left a Champions League play-off looming before Sunday's trip to Hoffenheim.",
+      "src": "1sF9FL5gTBJPQbWhY8i9FL6gwhwLerzvf@2026-12-09T13:11:00.832Z"
+    },
+    {
       "slug": "real-madrid-digest-2026-12-08",
       "pub": "real-madrid-digest",
       "date": "2026-12-08",
