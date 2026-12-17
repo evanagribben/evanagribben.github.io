@@ -3,12 +3,28 @@
   "url": "https://evanagribben.github.io",
   "editions": [
     {
+      "slug": "juventus-digest-2026-12-17",
+      "pub": "juventus-digest",
+      "date": "2026-12-17",
+      "title": "Rome becomes Spalletti's proving ground after the Monza collapse",
+      "dek": "Juventus visit Roma on Saturday seventh in Serie A after a home loss to Monza, with Spalletti under pressure and Locatelli and Thuram injured.",
+      "src": "1fJ0xn-CF3tSj0zYugIBq2fg6E0OYG6tZ@2026-12-17T18:39:01.591Z"
+    },
+    {
       "slug": "inter-digest-2026-12-17",
       "pub": "inter-digest",
       "date": "2026-12-17",
       "title": "Three times behind, three times level: Inter's defence is now the story",
       "dek": "Inter drew 3-3 with Torino after trailing three times, leaving them five points behind Lazio with a defensive crisis to fix before Lecce and the Supercoppa final.",
       "src": "1zA2YLusJn2CiX6p73OxOGiJP2PRaE5-f@2026-12-17T13:03:12.591Z"
+    },
+    {
+      "slug": "como-digest-2026-12-17",
+      "pub": "como-digest",
+      "date": "2026-12-17",
+      "title": "Defenders to the rescue: Como turn Bologna around before the Milan test",
+      "dek": "Defenders Jacobo Ramon and Alex Valle scored six minutes apart as Como came from behind to beat Bologna 2-1 and set up a top-five meeting with Milan at San Siro.",
+      "src": "1VS7ygZoMvxN5TRBcEMwZhn0CuBoodc9x@2026-12-17T19:29:14.580Z"
     },
     {
       "slug": "ac-milan-digest-2026-12-17",
