@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<meta name="dek" content="Arsenal are top of the Premier League at Christmas and six points clear, but eight matches without a clean sheet have turned the title defence nervy.">
+<meta name="headline" content="Top at Christmas, and nowhere near comfortable">
+<title>The Weekly Arsenal Digest</title>
+<style>
+  :root{
+    --red:#EF0107;
+    --navy:#023474;
+    --ink:#161616;
+    --body:#242424;
+    --muted:#5f5f5f;
+    --rule:#d8d8d8;
+    --tint:#f1f4f9;
+    --page:#ececed;
+    --sheet:#ffffff;
+    --win:#1d7a3e;
+    --draw:#6e6e6e;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--page);
+    color:var(--body);
+    font-family:'Source Serif 4',Georgia,'Times New Roman',serif;
+    font-size:1.125rem;
+    line-height:1.65;
+  }
+  .page{width:100%;background:var(--page);padding:1.5rem 0 2.5rem;}
+  .sheet{
+    width:100%;
+    max-width:860px;
+    margin:0 auto;
+    background:var(--sheet);
+    padding:1.75rem 1rem 2rem;
+    border:1px solid #dcdcdc;
+  }
+  @media (min-width:700px){ .sheet{padding:2.5rem 2.75rem 2.75rem;} }
+  .label{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.18em;
+    font-size:0.6875rem;
+    font-weight:700;
+    line-height:1.5;
+  }
+  .stamp{color:#6b6b6b;text-align:center;letter-spacing:0.25em;font-size:0.7rem;padding-bottom:0.75rem;}
+  h1.nameplate{
+    font-family:Georgia,'Times New Roman',serif;
+    color:var(--red);
+    font-size:2.3rem;
+    line-height:1.12;
+    margin:0;
+    text-align:center;
+    letter-spacing:-0.01em;
+  }
+  @media (min-width:700px){ h1.nameplate{font-size:3.4rem;} }
+  .rule-heavy{border:0;border-top:3px solid var(--ink);margin:0;}
+  .rule-thin{border:0;border-top:1px solid var(--ink);margin:0;}
+  .rule-light{border:0;border-top:1px solid var(--rule);margin:0;}
+  .masthead-inner{padding:0.6rem 0 0.5rem;}
+  .tagline{color:var(--muted);text-align:center;letter-spacing:0.2em;padding:0.55rem 0 0.1rem;}
+  .dateline{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    text-transform:uppercase;letter-spacing:0.15em;font-size:0.6875rem;font-weight:600;
+    color:var(--muted);display:flex;flex-wrap:wrap;gap:0.4rem 1.1rem;justify-content:center;
+    padding:0.55rem 0;
+  }
+  h2.kicker{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+    text-transform:uppercase;letter-spacing:0.2em;font-size:0.75rem;font-weight:700;
+    color:var(--navy);margin:0;padding:0.5rem 0 0;
+  }
+  .section{margin-top:2.6rem;}
+  .section-rule{border:0;border-top:2px solid var(--navy);margin:0 0 0.15rem;}
+  h3.hl{
+    font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-weight:800;letter-spacing:-0.015em;color:var(--ink);
+    font-size:1.8rem;line-height:1.16;margin:1.1rem 0 0;
+  }
+  @media (min-width:700px){ h3.hl{font-size:2.35rem;} }
+  h4.hl{
+    font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-weight:700;letter-spacing:-0.015em;color:var(--ink);
+    font-size:1.25rem;line-height:1.25;margin:1.6rem 0 0;
+  }
+  h5.sub{
+    font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;
+    font-weight:700;letter-spacing:-0.01em;color:var(--navy);
+    font-size:1rem;line-height:1.3;margin:1.5rem 0 0;
+  }
+  .dek{font-style:italic;color:#3d3d3d;font-size:1.15rem;line-height:1.5;margin:0.6rem 0 0;max-width:62ch;}
+  p{margin:0.95rem 0 0;}
+  .section > p, .section > .brief p, .section > h5 + p{max-width:68ch;}
+  h3.hl, h4.hl{max-width:24ch;}
+  .lead-first::first-letter{
+    float:left;font-family:Georgia,'Times New Roman',serif;color:var(--ink);
+    font-size:3.9rem;line-height:0.82;padding:0.18rem 0.5rem 0 0;font-weight:700;
+  }
+  .pull{
+    border-left:4px solid var(--navy);padding:0.3rem 0 0.3rem 1.1rem;margin:1.6rem 0 0.2rem;
+    font-style:italic;font-size:1.2rem;line-height:1.45;color:#1d1d1d;
+  }
+  .pull .attrib{display:block;font-style:normal;font-size:0.8rem;color:var(--muted);
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:0.15em;margin-top:0.5rem;}
+  .box{margin:1.7rem 0 0;padding:1rem 1.05rem 1.1rem;border-top:3px solid var(--navy);background:var(--sheet);border-bottom:1px solid var(--rule);}
+  .box.tinted{background:var(--tint);}
+  .box.gold{border-top-color:#9a6b00;}
+  .box .label{color:var(--navy);padding-bottom:0.3rem;}
+  .box p{margin:0.5rem 0 0;font-size:0.98rem;}
+  .box ul{margin:0.5rem 0 0;padding-left:1.1rem;}
+  .box li{margin:0.4rem 0 0;font-size:0.98rem;line-height:1.55;}
+  .kv{width:100%;border-collapse:collapse;margin-top:0.5rem;}
+  .kv td{padding:0.38rem 0;border-bottom:1px solid var(--rule);vertical-align:top;font-size:0.98rem;}
+  .kv tr:last-child td{border-bottom:0;}
+  .kv td.k{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;text-transform:uppercase;
+    letter-spacing:0.1em;font-size:0.7rem;font-weight:700;color:var(--muted);width:31%;padding-right:1rem;padding-top:0.6rem;}
+  .kv.names td.k{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;text-transform:none;
+    letter-spacing:-0.01em;font-size:0.95rem;color:var(--ink);padding-top:0.42rem;width:29%;}
+  @media (max-width:619px){
+    .kv td, .kv td.k{display:block;width:auto;border-bottom:0;padding:0.1rem 0 0;}
+    .kv td.k{padding:0.75rem 0 0.1rem;}
+    .kv tr{display:block;border-bottom:1px solid var(--rule);padding-bottom:0.55rem;}
+    .kv tr:last-child{border-bottom:0;}
+  }
+  a{color:var(--navy);}
+  a:focus-visible, button:focus-visible{outline:3px solid var(--navy);outline-offset:2px;}
+  .ars{color:var(--red);font-weight:700;}
+  .club{color:var(--navy);font-weight:700;}
+  .per{font-weight:700;color:var(--ink);}
+  .tracker{display:flex;flex-wrap:wrap;gap:0.5rem 0.9rem;align-items:baseline;padding:0.85rem 0 0.9rem;}
+  .tracker .pos{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:800;font-size:0.95rem;color:var(--ink);}
+  .chips{display:flex;flex-wrap:wrap;gap:0.3rem;}
+  .chip{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.6rem;font-weight:700;
+    letter-spacing:0.02em;text-transform:uppercase;color:#ffffff;padding:0.3rem 0.34rem;border-radius:3px;
+    white-space:nowrap;line-height:1.3;
+  }
+  .chip.w{background:var(--win);}
+  .chip.d{background:var(--draw);}
+  .chip.l{background:var(--red);}
+  .toc{padding:0.85rem 0 0.9rem;}
+  .toc .links{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.92rem;line-height:2;margin-top:0.35rem;}
+  .toc a{text-decoration:underline;white-space:nowrap;}
+  .toc .sep{color:var(--rule);padding:0 0.35rem;}
+  .toccontrol{
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:0.15em;
+    font-size:0.65rem;font-weight:700;color:var(--navy);background:#ffffff;border:1px solid var(--navy);
+    padding:0.75rem 1rem;cursor:pointer;margin-top:0.7rem;border-radius:3px;min-height:44px;
+  }
+  table.data{width:100%;border-collapse:collapse;margin-top:0.6rem;font-size:0.93rem;}
+  table.data th{
+    font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:0.68rem;text-transform:uppercase;
+    letter-spacing:0.12em;color:var(--muted);text-align:left;padding:0.4rem 0.4rem 0.4rem 0;border-bottom:1px solid var(--ink);font-weight:700;
+  }
+  table.data td{padding:0.45rem 0.4rem 0.45rem 0;border-bottom:1px solid var(--rule);vertical-align:top;}
+  table.data td.num, table.data th.num{text-align:right;padding-right:0;}
+  tr.me td{background:var(--tint);font-weight:700;}
+  .barrow td{border-bottom:1px solid var(--rule);padding:0.42rem 0;}
+  .barname{font-size:0.93rem;width:38%;padding-right:0.6rem;}
+  .barwrap{width:100%;background:#eeeeee;}
+  .bar{background:var(--navy);height:0.72rem;}
+  .barmark{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700;font-size:0.85rem;text-align:right;width:3rem;padding-left:0.5rem;}
+  .cap{font-size:0.86rem;color:var(--muted);font-style:italic;margin-top:0.55rem;}
+  .brief{margin-top:0.9rem;padding-top:0.9rem;border-top:1px solid var(--rule);}
+  .brief:first-of-type{border-top:0;}
+  .brief strong{font-family:Figtree,'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:700;}
+  .foot{margin-top:2.6rem;background:#141414;color:#e7e7e7;padding:1.4rem 1.1rem 1.5rem;}
+  .foot a{color:#bcd0ea;}
+  .foot p{font-size:0.88rem;margin:0.55rem 0 0;}
+  .feedback{text-align:center;margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid var(--rule);}
+  .feedback p{font-size:0.98rem;}
+  @media (prefers-reduced-motion:reduce){ *{animation:none !important;transition:none !important;} }
+</style>
+</head>
+<body>
+<div class="page">
+<div class="sheet">
+
+  <div class="label stamp">Stoppage Time</div>
+
+  <hr class="rule-heavy">
+  <div class="masthead-inner">
+    <h1 class="nameplate">The Weekly Arsenal Digest</h1>
+    <div class="label tagline">All Arsenal, every Tuesday</div>
+  </div>
+  <hr class="rule-thin">
+  <div class="dateline">
+    <span>Tuesday, December 22, 2026</span>
+    <span>North London</span>
+    <span>Flagship Edition</span>
+  </div>
+  <hr class="rule-heavy">
+
+  <!-- SEASON TRACKER -->
+  <div class="tracker">
+    <span class="pos">1st in the Premier League &middot; 37 points from 16 &middot; 6 clear of Manchester City</span>
+    <div class="chips">
+      <span class="chip w">W 2-1 SLA</span>
+      <span class="chip w">W 1-0 HUL</span>
+      <span class="chip d">D 2-2 NEW</span>
+      <span class="chip d">D 1-1 DOR</span>
+      <span class="chip d">D 2-2 MCI</span>
+      <span class="chip d">D 1-1 BRE</span>
+      <span class="chip d">D 1-1 TOT</span>
+      <span class="chip l">L 2-4 RMA</span>
+      <span class="chip w">W 4-1 BOU</span>
+      <span class="chip w">W 3-2 MUN</span>
+    </div>
+    <span class="pos">Next: Crystal Palace (away), Sunday</span>
+  </div>
+  <hr class="rule-light">
+
+  <!-- NEXT MATCH CARD -->
+  <div class="box">
+    <div class="label">Next match</div>
+    <table class="kv">
+      <tr><td class="k">Opponent</td><td>Crystal Palace (away)</td></tr>
+      <tr><td class="k">Competition</td><td>Premier League, matchweek 17</td></tr>
+      <tr><td class="k">Date</td><td>Sunday, December 27, 2026</td></tr>
+      <tr><td class="k">Kickoff (Pacific)</td><td>11:00 a.m. PT (7:00 p.m. GMT)</td></tr>
+      <tr><td class="k">Venue</td><td>Selhurst Park, London</td></tr>
+      <tr><td class="k">Watch in the US</td><td>NBC and Peacock (Spanish-language coverage on Telemundo)</td></tr>
+    </table>
+  </div>
+
+  <!-- CONTENTS -->
+  <div class="toc">
+    <div class="label" style="color:#023474;">In this edition</div>
+    <div class="links">
+      <a href="#the-lead">The Lead</a><span class="sep">&middot;</span>
+      <a href="#player-ratings">Player Ratings</a><span class="sep">&middot;</span>
+      <a href="#scouting-the-next-opponent">Scouting the Next Opponent</a><span class="sep">&middot;</span>
+      <a href="#transfer-news">Transfer News</a><span class="sep">&middot;</span>
+      <a href="#the-squad">The Squad</a><span class="sep">&middot;</span>
+      <a href="#hale-end">Hale End</a><span class="sep">&middot;</span>
+      <a href="#arsenal-women">Arsenal Women</a><span class="sep">&middot;</span>
+      <a href="#gunners-abroad">Gunners Abroad</a><span class="sep">&middot;</span>
+      <a href="#numbers-of-the-week">Numbers of the Week</a><span class="sep">&middot;</span>
+      <a href="#in-brief">In Brief</a><span class="sep">&middot;</span>
+      <a href="#what-to-watch">What to Watch</a>
+    </div>
+    <button class="toccontrol" id="toggleAll" type="button" aria-expanded="true" aria-controls="editionBody">Collapse all</button>
+  </div>
+
+  <!-- IF YOU READ NOTHING ELSE -->
+  <div class="box tinted">
+    <div class="label">If you read nothing else</div>
+    <ul>
+      <li>Arsenal spend Christmas top of the Premier League on 37 points, six clear of Manchester City, after beating Manchester United 3-2.</li>
+      <li>Arsenal have not kept a clean sheet in eight straight matches, and Manchester United out-created them by 2.54 expected goals to 1.09.</li>
+      <li>David Ornstein says RB Leipzig winger Antonio Nusa is Arsenal's top January target, though Leipzig have told them he is not for sale.</li>
+    </ul>
+  </div>
+
+  <div id="editionBody">
+
+  <!-- THE LEAD -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="the-lead" data-toc="The Lead">The Lead</h2>
+    <h3 class="hl">Top at Christmas, and nowhere near comfortable</h3>
+    <p class="dek">Six points clear, one defeat all season, and a back four that has stopped keeping the door shut. Arsenal are winning the league and losing the thing that won it for them.</p>
+
+    <p class="lead-first">The scoreboard at the Emirates on Sunday evening read <span class="ars">Arsenal</span> 3, <span class="club">Manchester United</span> 2. The expected goals board read 1.09 to 2.54 the other way. Both numbers are true, and the gap between them is the story of Arsenal's season so far.</p>
+
+    <p>This is a team that has lost once in sixteen league games and sits <a href="https://www.premierleague.com/en/tables/premier-league/2026-27" target="_blank" rel="noopener noreferrer">six points clear at the top</a>. It is also a team that has not kept a clean sheet since November 7. Those two sentences used to be mutually exclusive at this club. Last season Arsenal won the title by conceding less than anyone in Europe's big five leagues. This season they are winning it by outscoring the mistakes.</p>
+
+    <h5 class="sub">The first half was the plan. The second half was the problem.</h5>
+
+    <p>For forty-five minutes on Sunday the plan worked beautifully. <span class="per">Christos Tzolis</span> opened his Arsenal account inside seven minutes with a thumped finish after a one-two off <span class="per">Gabriel</span>. <span class="per">Piero Hincapi&eacute;</span> powered in a header from a <span class="per">Ben White</span> cross just past the half-hour. Arsenal were attacking United's left side at will, and <span class="per">Noni Madueke</span> somehow scuffed wide from six yards with the goal gaping.</p>
+
+    <p>Then, seconds before the break, referee <span class="per">Jarred Gillett</span> gave United a penalty for Gabriel's hold on <span class="per">Harry Maguire</span>. VAR declined to send him to the monitor. <span class="per">Bruno Fernandes</span> scored. Former Premier League referee <span class="per">Dermot Gallagher</span> has since said the decision was wrong, and ex-official <span class="per">Graham Scott</span> noted the contact fell well short of what usually earns a penalty in this league.</p>
+
+    <p><span class="per">Kai Havertz</span> restored the two-goal cushion early in the second half, volleying in unmarked from six yards after White again got to the byline. And then Arsenal simply stopped playing. A slack <span class="per">Ezri Konsa</span> pass out from the back put Gabriel in no man's land, <span class="per">Marcus Rashford</span> crossed, and Fernandes headed his second. The last half hour was a scramble. <span class="per">Bryan Mbeumo</span> missed, Rashford missed, <span class="per">Diogo Dalot</span> hit the post.</p>
+
+    <div class="box tinted">
+      <div class="label">Key facts: Arsenal 3-2 Manchester United</div>
+      <table class="kv">
+        <tr><td class="k">Date and venue</td><td>Sunday, December 20, Emirates Stadium, 60,259</td></tr>
+        <tr><td class="k">Arsenal scorers</td><td>Tzolis, Hincapi&eacute;, Havertz</td></tr>
+        <tr><td class="k">United scorers</td><td>Fernandes (penalty, first half), Fernandes (second half)</td></tr>
+        <tr><td class="k">Expected goals</td><td>Arsenal 1.09, United 2.54</td></tr>
+        <tr><td class="k">Shots</td><td>Arsenal 11 (6 on target), United 16 (6 on target)</td></tr>
+        <tr><td class="k">Possession</td><td>Arsenal 49 per cent, United 51 per cent</td></tr>
+        <tr><td class="k">Assists</td><td>Ben White 2, Gabriel 1</td></tr>
+      </table>
+      <p class="cap" style="font-style:normal;">Sources: <a href="https://arseblog.news/2026/12/report-arsenal-3-2-manchester-united-inc-goals/" target="_blank" rel="noopener noreferrer">Arseblog News</a> and <a href="https://www.livescore.com/en/news/football/premier-league/arsenal-player-ratings-vs-man-utd-nervy-gunners-extend-lead-at-summit-si/" target="_blank" rel="noopener noreferrer">Sports Illustrated</a>.</p>
+    </div>
+
+    <h5 class="sub">Eight games, no clean sheet</h5>
+
+    <p>Run the sequence back. Hull City at home on November 7 was the last time Arsenal kept anyone out: 1-0, Martin &Oslash;degaard. Since then: 2-2 at Newcastle, 1-1 against Borussia Dortmund, 2-2 against Manchester City, 1-1 at Brentford, 1-1 at Tottenham, 2-4 against Real Madrid, 4-1 against Bournemouth, 3-2 against United. Eight matches, fourteen goals conceded, and not one shutout.</p>
+
+    <p>Havertz himself put it plainly this week when he said individual mistakes are costing Arsenal clean sheets. The data agrees. United's 2.54 expected goals was the highest any side has generated against Arsenal in the league this season, and it came against a team that had won two games in fifteen.</p>
+
+    <div class="pull">
+      Unnecessary nerves.
+      <span class="attrib">Mikel Arteta, on the closing half hour against Manchester United</span>
+    </div>
+
+    <h5 class="sub">The mitigation, and the worry</h5>
+
+    <p>There is a defence of the defence. <span class="per">William Saliba</span> has played three matches all season after a back problem picked up on World Cup duty with <span class="club">France</span>, and Arteta is managing his load rather than throwing him back in every three days. Konsa, a &pound;51m summer signing from <span class="club">Aston Villa</span>, has been asked to carry the position and is visibly short of confidence. <span class="per">Bukayo Saka</span> has missed thirteen games. <span class="per">Gabriel Martinelli</span> is in Saudi Arabia.</p>
+
+    <p>The worry is that it is not only personnel. Arsenal's attack has not covered for it. Twenty-eight league goals in sixteen games is a respectable return in isolation; it is a modest one for a side that was level with Manchester City on points only six weeks ago and that scored seventy-one on the way to the title last year.</p>
+
+    <p>What saves the arithmetic is that nobody else has taken the chance. City dropped points through November and sit on 31. <span class="club">Brighton</span> have an excellent goal difference and still trail by seven. <span class="club">Liverpool</span> are two back of City. Arsenal have been average for a month and have extended their lead doing it.</p>
+
+    <div class="box">
+      <div class="label">The title race, after 16 matches</div>
+      <table class="data">
+        <thead><tr><th>#</th><th>Club</th><th class="num">P</th><th class="num">GD</th><th class="num">Pts</th></tr></thead>
+        <tbody>
+          <tr class="me"><td>1</td><td>Arsenal</td><td class="num">16</td><td class="num">+14</td><td class="num">37</td></tr>
+          <tr><td>2</td><td>Manchester City</td><td class="num">16</td><td class="num">+11</td><td class="num">31</td></tr>
+          <tr><td>3</td><td>Brighton &amp; Hove Albion</td><td class="num">16</td><td class="num">+21</td><td class="num">30</td></tr>
+          <tr><td>4</td><td>Liverpool</td><td class="num">16</td><td class="num">+7</td><td class="num">29</td></tr>
+          <tr><td>5</td><td>Leeds United</td><td class="num">16</td><td class="num">+10</td><td class="num">27</td></tr>
+          <tr><td>6</td><td>Brentford</td><td class="num">16</td><td class="num">+12</td><td class="num">25</td></tr>
+        </tbody>
+      </table>
+      <p class="cap">The top six after matchweek 16. Arsenal lead on 37 points, Manchester City are second on 31, Brighton third on 30, Liverpool fourth on 29, Leeds fifth on 27 and Brentford sixth on 25. Arsenal's row is tinted.</p>
+    </div>
+
+    <h5 class="sub">What the next ten days decide</h5>
+
+    <p>Arsenal now get a rare four-day break with no football at all, then play twice before New Year: Crystal Palace away on Sunday, Fulham away on Wednesday. Both are the kind of fixture a champion is supposed to take six points from and a nervous side is supposed to find ways to drop two in.</p>
+
+    <p>Saka is the swing factor. Arteta said on Friday that his return to training was coming "soon" and the <em>Evening Standard</em> has Selhurst Park as a realistic date. A fit Saka changes the right-hand side, changes &Oslash;degaard's job, and changes how much Arsenal need from a January window the club has shown no urgency about.</p>
+
+    <p>Top at Christmas is worth something, though less than the cliche suggests: the Christmas leader has gone on to win the Premier League in 18 of its 34 seasons, a shade over half. And the version of Arsenal that won the league last May was built on not conceding. That version has not turned up since the first week of November.</p>
+  </div>
+
+  <!-- SECONDARY FEATURE -->
+  <div class="section">
+    <h4 class="hl">Seven years of Arteta, and the contracts that decide the next ones</h4>
+    <p class="dek">Rice and Timber are tied down to 2031. &Oslash;degaard is in talks. Havertz is the one nobody can agree on.</p>
+
+    <p>Sunday marked seven years to the day since <span class="per">Mikel Arteta</span> walked into Arsenal as head coach on December 20, 2019. "I've loved every minute of it," he said this week. He has a Premier League title, a Community Shield, a Champions League final and the best squad the club has assembled this century. He also has nine first-team players whose contracts expire in 2028, which is the next thing the club has to solve.</p>
+
+    <p>Two are done. <span class="per">Declan Rice</span> signed through to June 2031 on December 8. <span class="per">Jurri&euml;n Timber</span> followed on December 16, also to 2031. That is the spine of the next five years locked in before Christmas.</p>
+
+    <p>The captain is next. Arteta <a href="https://arseblog.news/2026/12/we-need-to-get-that-one-done-arteta-confirms-odegaard-contract-talks/" target="_blank" rel="noopener noreferrer">confirmed on Friday</a> that talks with <span class="per">Martin &Oslash;degaard</span>, whose deal runs to 2028, are under way and being handled by sporting director <span class="per">Andrea Berta</span>. Asked whether it would be sorted before the summer, he said: "Yes, I hope so. That's the objective. He knows very clearly what we think of him, what I think of him and what his team-mates think of him, and we need to get that one done." TEAMtalk report the talks are at an advanced stage.</p>
+
+    <p>Havertz is the genuinely open question, and it gets its own write-up in Transfer News below.</p>
+  </div>
+
+  <!-- PLAYER RATINGS -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="player-ratings" data-toc="Player Ratings">Player Ratings</h2>
+    <h4 class="hl">Arsenal 3-2 Manchester United</h4>
+    <p class="dek">The Digest's own marks, informed by the match reports and statistics cited below. Full-backs won the game; centre-backs nearly lost it.</p>
+
+    <div class="box">
+      <div class="label">Starters</div>
+      <table class="kv names">
+        <tr><td class="k">David Raya: 7</td><td>Two sharp late saves from Rashford and Fernandes kept the lead intact. No blame for either goal, though he spilled one long-range effort.</td></tr>
+        <tr><td class="k">Ben White: 9</td><td>Two assists and the best player on the pitch. Picked his moments to burst forward and United could not live with him. Off on 75.</td></tr>
+        <tr><td class="k">Ezri Konsa: 5</td><td>Needed treatment for an early ankle knock, then gifted United their second with a loose pass out of defence. Visibly short of confidence.</td></tr>
+        <tr><td class="k">Gabriel: 7</td><td>An assist, double-digit defensive actions and a penalty conceded for a hold the ex-referees say was not one. Hesitant in the build-up to United's second.</td></tr>
+        <tr><td class="k">Piero Hincapi&eacute;: 8</td><td>Scored, hit the post earlier, and his runs from left-back were Arsenal's most consistent route forward.</td></tr>
+        <tr><td class="k">Declan Rice: 7.5</td><td>Started the opener with a pinpoint diagonal and bullied United's midfield for an hour. Faded with everyone else.</td></tr>
+        <tr><td class="k">Bruno Guimar&atilde;es: 7.5</td><td>Picked the passes for the first and third goals and set Madueke up for the miss of the night. Tiring by 83.</td></tr>
+        <tr><td class="k">Noni Madueke: 6.5</td><td>Direct, brave, constantly took people on, and then scuffed wide from six yards with an open goal. That miss nearly cost three points.</td></tr>
+        <tr><td class="k">Martin &Oslash;degaard: 7</td><td>Quiet by his standards, with long spells out of the game. Off on 84 looking leggy.</td></tr>
+        <tr><td class="k">Christos Tzolis: 8</td><td>A stunning first Arsenal goal and a menace all evening. Decision-making in the final third still needs calming.</td></tr>
+        <tr><td class="k">Kai Havertz: 8</td><td>Scored the winner from six yards and was a constant threat drifting wide to run in behind. Arsenal's only second-half shot on target.</td></tr>
+      </table>
+    </div>
+
+    <div class="box">
+      <div class="label">Substitutes (10 minutes or more)</div>
+      <table class="kv names">
+        <tr><td class="k">Jurri&euml;n Timber: 6</td><td>On for White at 75 with the game turning. Steadied the right side without matching the man he replaced.</td></tr>
+        <tr><td class="k">Eberechi Eze: 6</td><td>On at 75. Could not get on the ball in a half hour that was all defending.</td></tr>
+        <tr><td class="k">Mart&iacute;n Zubimendi: 6.5</td><td>First minutes in a month after a hamstring problem. Looked like a man trying to slow a runaway train.</td></tr>
+        <tr><td class="k">Mikel Merino: 6.5</td><td>Slowed the game where he could, but the ball would not stick anywhere near him.</td></tr>
+      </table>
+      <p class="cap">Unused: Kepa Arrizabalaga, William Saliba, Riccardo Calafiori, Viktor Gy&ouml;keres, Max Dowman.</p>
+    </div>
+
+    <div class="box">
+      <div class="label">Chart: the Digest's ratings, Arsenal 3-2 Manchester United</div>
+      <table style="width:100%;border-collapse:collapse;margin-top:0.6rem;">
+        <tr class="barrow"><td class="barname">Ben White</td><td><div class="barwrap"><div class="bar" style="width:90%;"></div></div></td><td class="barmark">9.0</td></tr>
+        <tr class="barrow"><td class="barname">Piero Hincapi&eacute;</td><td><div class="barwrap"><div class="bar" style="width:80%;"></div></div></td><td class="barmark">8.0</td></tr>
+        <tr class="barrow"><td class="barname">Christos Tzolis</td><td><div class="barwrap"><div class="bar" style="width:80%;"></div></div></td><td class="barmark">8.0</td></tr>
+        <tr class="barrow"><td class="barname">Kai Havertz</td><td><div class="barwrap"><div class="bar" style="width:80%;"></div></div></td><td class="barmark">8.0</td></tr>
+        <tr class="barrow"><td class="barname">Declan Rice</td><td><div class="barwrap"><div class="bar" style="width:75%;"></div></div></td><td class="barmark">7.5</td></tr>
+        <tr class="barrow"><td class="barname">Bruno Guimar&atilde;es</td><td><div class="barwrap"><div class="bar" style="width:75%;"></div></div></td><td class="barmark">7.5</td></tr>
+        <tr class="barrow"><td class="barname">David Raya</td><td><div class="barwrap"><div class="bar" style="width:70%;"></div></div></td><td class="barmark">7.0</td></tr>
+        <tr class="barrow"><td class="barname">Gabriel</td><td><div class="barwrap"><div class="bar" style="width:70%;"></div></div></td><td class="barmark">7.0</td></tr>
+        <tr class="barrow"><td class="barname">Martin &Oslash;degaard</td><td><div class="barwrap"><div class="bar" style="width:70%;"></div></div></td><td class="barmark">7.0</td></tr>
+        <tr class="barrow"><td class="barname">Mart&iacute;n Zubimendi</td><td><div class="barwrap"><div class="bar" style="width:65%;"></div></div></td><td class="barmark">6.5</td></tr>
+        <tr class="barrow"><td class="barname">Mikel Merino</td><td><div class="barwrap"><div class="bar" style="width:65%;"></div></div></td><td class="barmark">6.5</td></tr>
+        <tr class="barrow"><td class="barname">Noni Madueke</td><td><div class="barwrap"><div class="bar" style="width:65%;"></div></div></td><td class="barmark">6.5</td></tr>
+        <tr class="barrow"><td class="barname">Jurri&euml;n Timber</td><td><div class="barwrap"><div class="bar" style="width:60%;"></div></div></td><td class="barmark">6.0</td></tr>
+        <tr class="barrow"><td class="barname">Eberechi Eze</td><td><div class="barwrap"><div class="bar" style="width:60%;"></div></div></td><td class="barmark">6.0</td></tr>
+        <tr class="barrow"><td class="barname">Ezri Konsa</td><td><div class="barwrap"><div class="bar" style="width:50%;"></div></div></td><td class="barmark">5.0</td></tr>
+      </table>
+      <p class="cap">Each bar is sized to that player's mark out of ten, highest at the top. White leads on 9.0; Konsa is lowest on 5.0. Every mark is also printed beside its bar and in the tables above.</p>
+    </div>
+  </div>
+
+  <!-- SCOUTING -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="scouting-the-next-opponent" data-toc="Scouting the Next Opponent">Scouting the Next Opponent</h2>
+    <h4 class="hl">Crystal Palace: dangerous for an hour, broken after it</h4>
+    <p class="dek">Thomas Frank's side have scored first in game after game and keep finding ways to concede at the death. Arsenal have to survive the opening and then punish the collapse.</p>
+
+    <p><span class="club">Crystal Palace</span> are in the relegation zone and will spend Christmas there. They have 12 points from 16 games, a goal difference of minus 16, and have conceded more goals than anyone in the division. Opta's supercomputer, published by the BBC on Friday, put their relegation chance at 60 per cent, second only to <span class="club">Ipswich Town</span>.</p>
+
+    <p>They are not, however, a soft touch for the opening hour. <span class="per">Thomas Frank</span>, appointed on November 16 on a contract to 2029, has made them score. In the last three weeks they have led at <span class="club">Chelsea</span>, led <span class="club">Aston Villa</span> 3-0, beaten <span class="club">Manchester United</span> 2-1 at Selhurst, knocked <span class="club">Sunderland</span> out of the EFL Cup to reach the semi-finals, and gone 2-0 up at the Stadium of Light on Sunday. They have won one of those.</p>
+
+    <h5 class="sub">The collapse pattern</h5>
+
+    <p>Palace conceded twice in stoppage time to lose at Chelsea. They let a 3-0 lead over Villa become 3-3 with a goal in the 95th minute. On Sunday, <span class="per">Dar&iacute;o Osorio</span> scored twice inside the first half at Sunderland, Frank took him off at the break, and <span class="per">Nordi Mukiele</span> and <span class="per">Kevin Danso</span> levelled it, Danso with a header five minutes into added time. <a href="https://theanalyst.com/articles/sunderland-vs-crystal-palace-stats-premier-league-12-2026" target="_blank" rel="noopener noreferrer">Opta</a> note that since the start of December, Palace have dropped seven points from winning positions, the most of any side in the league. Frank said afterwards he is at a loss to explain it.</p>
+
+    <h5 class="sub">Who Arsenal have to stop</h5>
+
+    <p><span class="per">Jean-Philippe Mateta</span> is the one who settles games: he scored both against United and Frank ruled out a January exit for him earlier this month. <span class="per">Dar&iacute;o Osorio</span> is the one in form, with a double at Sunderland and the pace to attack the space behind an Arsenal back line that has looked uncertain. <span class="per">Adam Wharton</span> remains the player who makes them function in midfield, and <span class="per">Y&eacute;remy Pino</span> has been a persistent supplier from wide. In goal, <span class="per">Dean Henderson</span> is more than capable of a night that frustrates a title favourite.</p>
+
+    <h5 class="sub">Where they are vulnerable</h5>
+
+    <p>Everywhere, late. Their goals-against column is relegation arithmetic, and the pattern is concentration rather than ability. Frank also has a fixture problem: he complained last week that Palace face fourteen games in forty-five days and asked for two of them to be moved. Arsenal arrive at Selhurst three days before Palace host <span class="club">Bournemouth</span>.</p>
+
+    <div class="box">
+      <div class="label">Crystal Palace at a glance</div>
+      <table class="kv">
+        <tr><td class="k">League position</td><td>In the relegation zone, 12 points from 16 games, goal difference minus 16</td></tr>
+        <tr><td class="k">Manager</td><td>Thomas Frank, appointed November 16, 2026, contract to 2029</td></tr>
+        <tr><td class="k">Recent form</td><td>Drew 2-2 at Sunderland, beat Man Utd 2-1, drew 3-3 with Villa, lost 2-1 at Chelsea</td></tr>
+        <tr><td class="k">Still alive in</td><td>EFL Cup semi-finals</td></tr>
+        <tr><td class="k">Danger men</td><td>Jean-Philippe Mateta, Dar&iacute;o Osorio, Adam Wharton</td></tr>
+        <tr><td class="k">Last season</td><td>Finished 15th and won the UEFA Conference League under Oliver Glasner</td></tr>
+        <tr><td class="k">Arsenal connection</td><td>Eberechi Eze joined Arsenal from Palace for &pound;60m in August 2025</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- TRANSFER NEWS -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="transfer-news" data-toc="Transfer News">Transfer News</h2>
+
+    <h4 class="hl">Nusa is the target. Leipzig have already said no.</h4>
+    <p class="dek">Ornstein has Arsenal's January priority down as the Norway winger. The Athletic has Leipzig refusing to sell. Both can be true, and usually are, in the week before a window opens.</p>
+
+    <p>The clearest signal of the week came on Tuesday from <span class="per">David Ornstein</span>, speaking via Give Me Sport. "I think <span class="ars">Arsenal</span> are ready to do something," he said. "Always backed by the ownership here, the Kroenke family, and the top target for them in this January window is <span class="per">Antonio Nusa</span> of <span class="club">RB Leipzig</span>." On the player's side, Ornstein added: "I don't think personal terms would be any issue. I think he would be up for a move to Arsenal. That's not to say he's agitating to leave RB Leipzig."</p>
+
+    <p>Set against that, <a href="https://arseblog.news/2026/12/arteta-on-january-opportunities-as-leipzig-rule-out-nusa-exit/" target="_blank" rel="noopener noreferrer">The Athletic reported on December 17</a> that Leipzig have already told Arsenal the 21-year-old is going nowhere next month. His contract runs to 2029, which gives the Bundesliga club every card.</p>
+
+    <h5 class="sub">Why him, and why now</h5>
+
+    <p>Arsenal sold two experienced left-sided forwards in the summer, <span class="per">Gabriel Martinelli</span> to <span class="club">Al-Hilal</span> for a club-record &pound;60m and <span class="per">Leandro Trossard</span> to <span class="club">Besiktas</span>, and replaced them with one player, Tzolis. With Saka out for thirteen games, the left side has been Tzolis or nothing. Nusa has 10 goals and 9 assists in 22 games for Leipzig this season, plus a goal and an assist in six Nations League games for <span class="club">Norway</span>.</p>
+
+    <p>One complicating rival has possibly stepped back: <span class="per">Fabrizio Romano</span> reports <span class="club">Paris Saint-Germain</span> are hunting a winger but are unwilling to pay the sort of fee Nusa would command. That would clear Arsenal's biggest competitor, if Leipzig ever soften.</p>
+
+    <p><strong>Certainty tier: concrete interest.</strong> Top target identified by a tier-one source, player receptive, selling club publicly refusing. No bid, and no talks between clubs reported.</p>
+
+    <h4 class="hl">The Havertz question nobody can answer the same way twice</h4>
+    <p class="dek">Four well-sourced reporters, four different versions of whether Arsenal want to extend their centre-forward.</p>
+
+    <p><span class="per">Kai Havertz</span>'s contract runs to June 30, 2028, which means from January 1 he enters the final eighteen months. What happens next depends entirely on which reporter you believe, and this week they did not agree.</p>
+
+    <p><span class="per">Christian Falk</span> of <em>Bild</em> reported that Havertz can "absolutely imagine" playing for <span class="club">Bayern Munich</span>, with no talks and no January bid. <span class="per">Florian Plettenberg</span> said extension talks with Arsenal have not begun and that all parties are relaxed. <a href="https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/exclusive-arsenal-take-major-step-to-keep-kai-havertz-amid-bayern-interest" target="_blank" rel="noopener noreferrer">FootballTransfers reported the opposite</a>: that Arsenal have no intention of selling and have already discussed extending him to 2030.</p>
+
+    <p>And then <span class="per">Raphael Honigstein</span>, who is as plugged into the German end of this as anyone, said what he is hearing from Arsenal is that a new contract "is not a given," and that the club are still asking themselves whether Havertz is the player to lead the line for the next cycle. Ornstein, separately, has described Bayern's admiration as long-standing and framed the realistic scenario as free agency in 2028 rather than a transfer now.</p>
+
+    <p>For what it is worth, Havertz has six Premier League goals this season, the most of any Arsenal player, and scored the winner on Sunday.</p>
+
+    <p><strong>Certainty tier: rumour and briefing, in both directions.</strong> No formal talks confirmed by the club. Treat every version of this story as contested until Arsenal say something.</p>
+
+    <div class="box tinted">
+      <div class="label">Ins and outs</div>
+      <p><strong>Confirmed in (summer 2026):</strong> Piero Hincapi&eacute; from Bayer Leverkusen (&pound;34.5m), Christos Tzolis from Club Brugge (&pound;34m), Bruno Guimar&atilde;es from Newcastle United (&pound;75m), Ezri Konsa from Aston Villa (&pound;51m plus &pound;4m), Illan Meslier (free).</p>
+      <p><strong>Confirmed out (summer 2026):</strong> Gabriel Martinelli to Al-Hilal (&pound;60m, club record sale), Leandro Trossard to Besiktas (&pound;15.4m plus add-ons), Jakub Kiwior to Porto, Gabriel Jesus to Barcelona, F&aacute;bio Vieira to Hamburg, Christian N&oslash;rgaard to Everton, Karl Hein to Werder Bremen, Reiss Nelson (contract terminated).</p>
+      <p><strong>Out on loan:</strong> Ethan Nwaneri at Borussia Dortmund, Tommy Setford at Stevenage, Ismeal Kabia at St Mirren, Khari Ranson at Billericay Town, Archie Stevens at Sutton United.</p>
+      <p><strong>New contracts signed this month:</strong> Declan Rice to June 2031, Jurri&euml;n Timber to June 2031.</p>
+      <p><strong>January window:</strong> opens Friday, January 1, 2027, closes Monday, February 1 at 11pm UK time. Net spend so far this season: minus &pound;76.4m.</p>
+    </div>
+
+    <h4 class="hl">The Rumour Mill</h4>
+    <p class="dek">The smaller links, with the certainty labelled. Most of these will go nowhere, and the club's recent January record says so.</p>
+
+    <p><span class="per">Alphadjo Ciss&eacute;</span>, <span class="club">AC Milan</span>, 20. Sky Sports reported on December 7 that Arsenal and <span class="club">Brighton</span> are both tracking him. Ten goals in 17 appearances, six in 12 Serie A outings, versatile across the front line. Sky describe a January move as difficult but not impossible; Milan signed him from <span class="club">Hellas Verona</span> only last winter and have no obvious reason to sell mid-season. <em>Link, with credible tracking.</em></p>
+
+    <p><span class="per">Gustavo Varela</span>, <span class="club">Monza</span>, 21. The Portuguese striker is said by <em>Football Italia</em> to be on the radar. <em>Rumour. Arseblog are openly unconvinced.</em></p>
+
+    <p><span class="per">Owen Emeka</span>, <span class="club">Granada</span>, 17. BBC Sport report Arsenal are monitoring the striker. <em>Monitoring, academy-level.</em></p>
+
+    <p><span class="per">Victor Froholdt</span>, <span class="club">Porto</span>, 20. <em>Correio da Manh&atilde;</em>, carried in Tuesday's BBC gossip column, says Arsenal are considering a bid for the midfielder, who has an &pound;84m release clause, in January or the summer. <em>Gossip column. Low confidence.</em></p>
+
+    <p><span class="per">Givairo Read</span>, <span class="club">Feyenoord</span>, 20. CaughtOffside report Arsenal and <span class="club">Manchester City</span> are both interested in the right-back at a cost of at least &euro;50m. <em>Aggregator-level. Unverified.</em></p>
+
+    <p><span class="per">Nicol&ograve; Tresoldi</span>, Tzolis's former <span class="club">Club Brugge</span> team-mate, has been linked all autumn and is now reportedly attracting <span class="club">Bayern Munich</span> too. <em>Long-running link, no concrete stage reported.</em></p>
+
+    <p><strong>Dismissed:</strong> <span class="per">Mart&iacute;n Zubimendi</span> publicly shut down talk of a return to Spain last month ("there's absolutely nothing to it"). Suggestions that <span class="per">Cristhian Mosquera</span> is bound for <span class="club">Fenerbahce</span> or that <span class="per">Kepa Arrizabalaga</span> would be allowed to join <span class="club">Valencia</span> mid-season have found no traction with anyone reliable.</p>
+
+    <p>Worth remembering before anyone gets excited: Trossard, in January 2023, remains Arsenal's last significant January signing. The club also already have four teenagers contracted to arrive during 2027.</p>
+  </div>
+
+  <!-- THE SQUAD -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="the-squad" data-toc="The Squad">The Squad</h2>
+    <h4 class="hl">The full-backs are carrying this team</h4>
+    <p class="dek">Arteta's selection against United told you what he thinks of his options. The numbers tell you where the goals are actually coming from.</p>
+
+    <p>Here is the statistic of Arsenal's season, courtesy of the post-match analysis on Sunday: Arsenal defenders have now combined for thirteen goal contributions in the Premier League this season, more than any other team in England. <span class="per">Ben White</span> has five league assists. <span class="per">Gabriel</span> has two goals and an assist. <span class="per">Riccardo Calafiori</span> has a goal and two assists. <span class="per">Jurri&euml;n Timber</span>, <span class="per">Ezri Konsa</span> and <span class="per">Piero Hincapi&eacute;</span> have a league goal each.</p>
+
+    <p>That is partly a compliment to <span class="per">Nicolas Jover</span>'s set-piece work, which has been the club's single most reliable source of goals for three seasons. It is also a symptom. When the defenders are your creative engine, the forwards are not doing enough.</p>
+
+    <h5 class="sub">Selection and shape</h5>
+
+    <p>Arteta set up 4-2-3-1 on Sunday and made two changes from the Bournemouth win, bringing in Konsa and Hincapi&eacute; for <span class="per">William Saliba</span> and Calafiori. The Saliba call looked odd given Arsenal had not played for a week and would not play again for another week, and it looked worse by full time. The explanation is straightforward: Saliba has played three matches all season and the club are easing him back from a back problem that required no surgery but kept him out from last season's Champions League final until early December.</p>
+
+    <p>The in-game management was the bigger talking point. With Arsenal 3-2 up and under siege, Arteta waited until the 83rd minute to change a midfield that had plainly stopped functioning. He was visibly furious on the touchline, gesturing at players to calm down. "Unnecessary nerves," he said afterwards, alongside a flat "never a penalty" on the Maguire decision.</p>
+
+    <h5 class="sub">Individual form</h5>
+
+    <p>Tzolis finally has his first Arsenal goal, five months after a &pound;34m move from Club Brugge, and he has five assists across all competitions. If Arsenal do not sign a left-winger, he is the plan. <span class="per">Noni Madueke</span>, meanwhile, is both the most willing dribbler in the squad and the owner of the miss of the week. <span class="per">Bruno Guimar&atilde;es</span> was outstanding, threading pass after pass through United's back line in what was comfortably his best performance since his &pound;75m move.</p>
+
+    <div class="box">
+      <div class="label">Availability</div>
+      <table class="kv">
+        <tr><td class="k">Bukayo Saka</td><td>Quad injury sustained ten minutes into the Bayern Munich game on October 21. Has missed 13 matches. Arteta said "soon" on a training return; the Evening Standard flags Crystal Palace on December 27 as a possible comeback.</td></tr>
+        <tr><td class="k">William Saliba</td><td>Available. Back from a World Cup back problem, played 90 minutes at Brentford on December 2 and started against Bournemouth, but was an unused substitute on Sunday.</td></tr>
+        <tr><td class="k">Mart&iacute;n Zubimendi</td><td>Available. Returned from a hamstring injury as a substitute against United, his first action in a month.</td></tr>
+        <tr><td class="k">Myles Lewis-Skelly</td><td>Omitted from the United squad entirely. Not thought to be injured and should be in contention at Selhurst Park.</td></tr>
+        <tr><td class="k">Cristhian Mosquera</td><td>Also left out on Sunday, also not believed to be injured.</td></tr>
+        <tr><td class="k">Ezri Konsa</td><td>Needed treatment for an ankle knock early against United but completed the match.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- HALE END -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="hale-end" data-toc="Hale End">Hale End</h2>
+    <h4 class="hl">A knockout tie at Adams Park, and a goalkeeper back from nowhere</h4>
+    <p class="dek">The U21s play their biggest game of the season tonight. One of the stories inside it is a third-choice keeper who had not played competitively for Arsenal since 2025.</p>
+
+    <p><span class="per">David Horseman</span>'s Arsenal U21s are at <span class="club">Wycombe Wanderers</span> this evening in the round of 32 of the EFL Trophy, the first time the club has reached the knockout stage of the competition since 2023-24. They have never gone beyond the quarter-finals.</p>
+
+    <p>They got here the hard way. Beaten 5-1 by <span class="club">Barnet</span> in the opening group game, they then came from behind twice, beating <span class="club">Leyton Orient</span> 2-1 and <span class="club">AFC Wimbledon</span> 2-1, the latter with goals from <span class="per">Evan Mooney</span> and a late <span class="per">Emerson Nwaneri</span> winner, to finish runners-up in Group F. Wycombe, 14th in League One, topped a group containing <span class="club">Chelsea</span>'s U21s, <span class="club">Reading</span> and <span class="club">Bristol Rovers</span>.</p>
+
+    <p>Honesty requires noting the context: the U21s sit 25th of 31 in their league. This is a side that has struggled all season for results and is being asked to go to a physical League One team on a cold December night.</p>
+
+    <h5 class="sub">Nygaard's second chance</h5>
+
+    <p>The goalkeeping story is a good one. <span class="per">Lucas Nygaard</span> started the campaign third choice behind <span class="per">Khari Ranson</span> and <span class="per">Jack Porter</span>. Ranson's loan to <span class="club">Billericay Town</span>, since extended on the back of impressive form, moved Nygaard up the queue, and when Porter had to come off at half time against <span class="club">Manchester City</span>'s U21s last week after a challenge, Nygaard went through an intense warm-up and played the second half. It was his first competitive appearance in an Arsenal shirt since 2025. He joined the club in 2024 and travelled with the first team to the United States that summer.</p>
+
+    <h5 class="sub">Others to watch</h5>
+
+    <p><span class="per">Andre Harriman-Annous</span> has a habit of producing on the big youth occasions and may be needed again. Midfielder <span class="per">Ife Ibrahim</span>, who has already made a first-team appearance this season in the EFL Cup, is playing for a January loan move. <span class="per">Max Dowman</span>, 16, remains the headline name of this generation: ten first-team appearances, two EFL Cup goals and a red card at Fleetwood, and an unused substitute against United on Sunday.</p>
+
+    <h5 class="sub">Loan watch</h5>
+
+    <p><span class="per">Tommy Setford</span> is at <span class="club">Stevenage</span> in League One for the season. <span class="per">Ismeal Kabia</span> is at <span class="club">St Mirren</span>. Ranson's spell at Billericay Town runs to January 18 and <span class="per">Archie Stevens</span> is at <span class="club">Sutton United</span> until January 10, so both are decisions the club has to take within a month.</p>
+  </div>
+
+  <!-- ARSENAL WOMEN -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="arsenal-women" data-toc="Arsenal Women">Arsenal Women</h2>
+    <h4 class="hl">Cushing lands, and inherits a team that has just remembered how to win</h4>
+    <p class="dek">A &pound;850,000 release fee, a contract to 2029, and a first assignment that includes PSG in the Champions League.</p>
+
+    <p>Arsenal ended a messy autumn with the two things they needed: a permanent head coach and back-to-back league wins.</p>
+
+    <p><span class="per">Nick Cushing</span> was <a href="https://www.skysports.com/football/news/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee" target="_blank" rel="noopener noreferrer">confirmed on Friday</a> as head coach on a contract running to the summer of 2029. Arsenal paid a release fee of around &pound;850,000 to NWSL side <span class="club">Denver Summit</span>, where the 42-year-old had been the franchise's first head coach. He managed <span class="club">Manchester City</span> Women from their 2014 relaunch until 2020, returned as interim in 2025, and spent time at <span class="club">New York City</span> in between. Arsenal wanted him back in 2024 when <span class="per">Jonas Eidevall</span> resigned, and he chose Denver instead.</p>
+
+    <p>"Arsenal is a huge club, one of the biggest in the women's game," he said on Friday. Chief executive <span class="per">Richard Garlick</span> called him "the right person to lead our women's first team into this next chapter," and director of women's football <span class="per">Clare Wheatley</span>, who has staked some reputation on the appointment, praised his record in player development.</p>
+
+    <h5 class="sub">Clarke-Reed signs off with a win</h5>
+
+    <p>Interim head coach <span class="per">Melissa Clarke-Reed</span>, in charge since <span class="per">Ren&eacute;e Slegers</span> departed by mutual agreement on November 27, took the team for one last match on Sunday and won it. Arsenal beat bottom-of-the-table <span class="club">Charlton Athletic</span> 3-0 at The Valley through <span class="per">Alessia Russo</span> and two Charlton own goals, the third from <span class="per">Ashleigh Neville</span>. It was Arsenal's first back-to-back WSL wins of the season, which tells you how the first half of the campaign went.</p>
+
+    <p>Arsenal sit sixth in the WSL on 21 points from 13 games: five wins, six draws, two defeats. <span class="club">Chelsea</span> lead on 33, <span class="club">Manchester City</span> are second on 29. The gap is already substantial, and the issue has been goals and home form rather than defending.</p>
+
+    <h5 class="sub">The European night that saved the autumn</h5>
+
+    <p>The high point came on December 16 at the U-Power Stadium in Monza, where Arsenal thrashed <span class="club">Inter Milan</span> 6-1 on the final matchday of the Women's Champions League league phase. <span class="per">Frida Maanum</span> opened the scoring inside two minutes on her 200th Arsenal appearance and added two assists; <span class="per">Georgia Stanway</span> made it two on 13 minutes; Russo scored a hat-trick, the last from the penalty spot; <span class="per">Stina Blackstenius</span> finished it in stoppage time.</p>
+
+    <p>It was not quite enough. Arsenal needed results elsewhere to go through automatically and finished seventh, which puts them in the seeded knockout play-off places. Friday's draw sent them to <span class="club">Paris Saint-Germain</span> over two legs in February.</p>
+
+    <p>One further piece of good news: <span class="per">Mariona Caldentey</span> returned to the squad at Charlton. Clarke-Reed admitted the team had missed her "a lot."</p>
+
+    <div class="box">
+      <div class="label">Arsenal Women: the state of play</div>
+      <table class="kv">
+        <tr><td class="k">WSL</td><td>6th, 21 points from 13 games (W5 D6 L2, 18-12)</td></tr>
+        <tr><td class="k">Champions League</td><td>7th in the league phase, seeded into the knockout play-offs</td></tr>
+        <tr><td class="k">Play-off tie</td><td>Paris Saint-Germain, two legs, February 16-17 and 23-24</td></tr>
+        <tr><td class="k">New head coach</td><td>Nick Cushing, contract to summer 2029, &pound;850,000 release fee</td></tr>
+        <tr><td class="k">Cushing's first match</td><td>Brighton at home, Sunday January 10, 2027</td></tr>
+        <tr><td class="k">Biggest win this season</td><td>6-1 away at Inter Milan, December 16</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- GUNNERS ABROAD -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="gunners-abroad" data-toc="Gunners Abroad">Gunners Abroad</h2>
+    <h4 class="hl">A quiet week by design, and a loan that needs a decision</h4>
+    <p class="dek">There is no international football in late December and Europe's league phases are done until January. That leaves the loanees, and one of them has a problem.</p>
+
+    <p>With the Champions League league phase paused until January 20 and no international windows open, the only Arsenal players in action abroad this week are on loan, and the Bundesliga has now broken for winter.</p>
+
+    <p><span class="per">Ethan Nwaneri</span>'s season at <span class="club">Borussia Dortmund</span> is not working. The 19-year-old joined on a season-long loan on September 1, with Arsenal receiving a &pound;4.3m loan fee, as cover for <span class="per">Giannis Konstantelias</span>'s cruciate injury. He has no goals and no assists in the Bundesliga across roughly 358 minutes, and one assist in around fifteen appearances in all competitions. At one point this month he had played 130 of a possible 900 minutes across ten Dortmund games, about 14 per cent.</p>
+
+    <p>Arsenal and Dortmund held talks in early December about his situation. Reports at the time were clear that these were not negotiations to terminate the loan, but the loan does contain a recall option that Arsenal could activate with the required notice. Given the player was averaging a cameo a fortnight under <span class="per">Niko Kovac</span>, and given Arsenal are short of attacking bodies themselves, it is one of the more interesting internal questions of the window.</p>
+
+    <p>Elsewhere, <span class="per">Tommy Setford</span> continues as <span class="club">Stevenage</span>'s goalkeeper in League One, and <span class="per">Ismeal Kabia</span> is in the Scottish Premiership with <span class="club">St Mirren</span>.</p>
+
+    <p>International football returns in March. Arsenal's next European fixture is away to <span class="club">Real Betis</span> on January 20, with <span class="club">Sabah</span> at home on January 27 closing the league phase. Arsenal are ninth on 11 points from six games, which currently means the knockout play-off round rather than a direct berth in the last sixteen.</p>
+  </div>
+
+  <!-- NUMBERS -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="numbers-of-the-week" data-toc="Numbers of the Week">Numbers of the Week</h2>
+    <div class="box gold">
+      <div class="label" style="color:#7a5500;">Four figures that explain the week</div>
+      <table class="kv">
+        <tr><td class="k">8</td><td>Consecutive matches in all competitions without a clean sheet, going back to the 1-0 win over Hull City on November 7.</td></tr>
+        <tr><td class="k">2.54</td><td>Manchester United's expected goals at the Emirates on Sunday, against Arsenal's 1.09. Arsenal won anyway.</td></tr>
+        <tr><td class="k">13</td><td>Goal contributions by Arsenal defenders in the Premier League this season, the most of any team in England.</td></tr>
+        <tr><td class="k">&pound;850,000</td><td>The release fee Arsenal paid Denver Summit to make Nick Cushing head coach of Arsenal Women.</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- IN BRIEF -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="in-brief" data-toc="In Brief">In Brief</h2>
+
+    <div class="brief"><p><strong>February kickoff times confirmed, mostly.</strong> The Premier League has set new times for four February fixtures. Arsenal host <span class="club">Liverpool</span> on Sunday February 7 at 4.30pm, travel to <span class="club">Ipswich Town</span> on Thursday February 11 at 8pm after TNT moved it back a day, host <span class="club">Fulham</span> on Saturday February 20 at 12.30pm, and go to <span class="club">Manchester United</span> on Sunday February 28 at 4.30pm. The Fulham game will shift to 8pm if Arsenal are away in the Champions League play-off that Wednesday.</p></div>
+
+    <div class="brief"><p><strong>Next season's home shirt has leaked again.</strong> A fresh leak of the 2027-28 home kit shows a tweaked design on what is now Adidas's eighth year supplying Arsenal. Details of the away shirt had already emerged in November.</p></div>
+
+    <div class="brief"><p><strong>Konsa plays down the lead.</strong> "Nothing is won in December," the defender said this week, pointing out how much of the season is left. After the week he has had, few will argue.</p></div>
+
+    <div class="brief"><p><strong>Arsenal have won back-to-back games for the first time in over a month.</strong> The run of five consecutive score draws that preceded the Real Madrid defeat was the club's first since September 1966.</p></div>
+
+    <div class="brief"><p><strong>Manchester United spend Christmas bottom.</strong> Sunday's defeat, combined with Crystal Palace's late equaliser at Sunderland, sent United to last place on goal difference. In 30 of the Premier League's 34 seasons the club bottom on Christmas Day has gone down; only West Brom, Sunderland, Leicester and Wolves have survived it.</p></div>
+
+    <div class="brief"><p><strong>Rice is the only Arsenal player in Gary Neville's half-season team.</strong> Sky Sports pundits named their Premier League teams of the season so far this week. For the division's leaders, one selection is a thin return, and a fair reflection of a side winning without anyone having a stellar individual campaign.</p></div>
+  </div>
+
+  <!-- WHAT TO WATCH -->
+  <div class="section">
+    <hr class="section-rule">
+    <h2 class="kicker" id="what-to-watch" data-toc="What to Watch">What to Watch</h2>
+    <p class="dek">All times Pacific. Arsenal's men return on Sunday; the women are away until January 10.</p>
+
+    <div class="box">
+      <div class="label">The next seven days</div>
+      <table class="kv">
+        <tr><td class="k">Tue Dec 22, 11:00 a.m.</td><td>Wycombe Wanderers v Arsenal U21, EFL Trophy round of 32, Adams Park. Under way as this edition publishes.</td></tr>
+        <tr><td class="k">Sun Dec 27, 11:00 a.m.</td><td>Crystal Palace v Arsenal, Premier League, Selhurst Park. NBC and Peacock in the US.</td></tr>
+        <tr><td class="k">Wed Dec 30, 11:30 a.m.</td><td>Fulham v Arsenal, Premier League, Craven Cottage. Kickoff was brought forward from 8pm to 7.30pm UK time.</td></tr>
+      </table>
+      <p class="cap">No Arsenal Women fixtures and no international football this week. Arsenal host Ipswich Town on Saturday January 2 at 7:00 a.m. Pacific, and the FA Cup third round takes them to Bradford City on January 8.</p>
+    </div>
+
+    <div class="box">
+      <div class="label">Standings snapshot</div>
+      <p>Arsenal lead the Premier League with 37 points from 16 games, six ahead of Manchester City on 31. Brighton are third on 30, Liverpool fourth on 29, Leeds fifth on 27, Brentford sixth on 25. At the other end, Crystal Palace sit in the relegation zone on 12 points with Manchester United bottom on 11.</p>
+      <p>In Europe, Arsenal are ninth in the Champions League league phase on 11 points from six games, which currently means a knockout play-off tie rather than direct passage to the last sixteen. Real Betis away on January 20 and Sabah at home on January 27 remain.</p>
+      <p>Arsenal Women are sixth in the WSL on 21 points from 13, with Chelsea leading on 33 and Manchester City second on 29.</p>
+    </div>
+  </div>
+
+  </div><!-- /editionBody -->
+
+  <!-- FEEDBACK -->
+  <div class="feedback">
+    <p>Was this edition useful?<br>
+    <a href="mailto:evanagribben@gmail.com?subject=The%20Weekly%20Arsenal%20Digest%20feedback%3A%20December%2022%2C%202026%3A%20useful&amp;body=Anything%20you%20would%20add%20or%20change%3F%20(optional)">Yes, it was</a>
+    <span style="color:#bbbbbb;padding:0 0.5rem;">&middot;</span>
+    <a href="mailto:evanagribben@gmail.com?subject=The%20Weekly%20Arsenal%20Digest%20feedback%3A%20December%2022%2C%202026%3A%20not%20useful&amp;body=Anything%20you%20would%20add%20or%20change%3F%20(optional)">Not really</a>
+    </p>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="foot">
+    <div class="label" style="color:#9fb6d4;">Sources</div>
+    <p><a href="https://arseblog.news/2026/12/report-arsenal-3-2-manchester-united-inc-goals/" target="_blank" rel="noopener noreferrer">Arseblog News match report</a> &middot;
+    <a href="https://www.livescore.com/en/news/football/premier-league/arsenal-player-ratings-vs-man-utd-nervy-gunners-extend-lead-at-summit-si/" target="_blank" rel="noopener noreferrer">Sports Illustrated ratings and stats</a> &middot;
+    <a href="https://www.premierleague.com/en/tables/premier-league/2026-27" target="_blank" rel="noopener noreferrer">Premier League table</a> &middot;
+    <a href="https://arseblog.news/2026/12/arteta-on-january-opportunities-as-leipzig-rule-out-nusa-exit/" target="_blank" rel="noopener noreferrer">Arteta on January and the Nusa stance</a> &middot;
+    <a href="https://sports.yahoo.com/soccer/articles/david-ornstein-tips-arsenal-sign-170000322.html" target="_blank" rel="noopener noreferrer">Ornstein on Nusa</a> &middot;
+    <a href="https://www.footballtransfers.com/en/transfer-news/uk-premier-league/2026/12/exclusive-arsenal-take-major-step-to-keep-kai-havertz-amid-bayern-interest" target="_blank" rel="noopener noreferrer">Havertz contract reporting</a> &middot;
+    <a href="https://arseblog.news/2026/12/we-need-to-get-that-one-done-arteta-confirms-odegaard-contract-talks/" target="_blank" rel="noopener noreferrer">Odegaard talks</a> &middot;
+    <a href="https://www.skysports.com/football/news/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee" target="_blank" rel="noopener noreferrer">Sky Sports on Cushing</a> &middot;
+    <a href="https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279" target="_blank" rel="noopener noreferrer">Inter 1-6 Arsenal</a> &middot;
+    <a href="https://dailycannon.com/2026/12/charlton-arsenal-women-report/" target="_blank" rel="noopener noreferrer">Charlton 0-3 Arsenal</a> &middot;
+    <a href="https://arseblog.news/2026/12/arsenal-u21s-ready-for-wycombe-test/" target="_blank" rel="noopener noreferrer">U21s at Wycombe</a> &middot;
+    <a href="https://arseblog.news/2026/12/nygaard-back-in-the-spotlight-for-arsenal-u21s/" target="_blank" rel="noopener noreferrer">Nygaard</a> &middot;
+    <a href="https://theanalyst.com/articles/sunderland-vs-crystal-palace-stats-premier-league-12-2026" target="_blank" rel="noopener noreferrer">Opta on Crystal Palace</a> &middot;
+    <a href="https://arseblog.news/2026/12/arsenals-february-schedule-sort-of-confirmed-but-not-really/" target="_blank" rel="noopener noreferrer">February fixtures</a> &middot;
+    <a href="https://www.aol.co.uk/articles/arsenal-team-news-bukayo-saka-060040000.html" target="_blank" rel="noopener noreferrer">Evening Standard injury update</a> &middot;
+    <a href="https://arseblog.news/2026/12/report-milans-cisse-among-young-attackers-on-arsenals-radar/" target="_blank" rel="noopener noreferrer">Cisse and the shortlist</a> &middot;
+    <a href="https://www.arsenal.com/fixtures/women/tables" target="_blank" rel="noopener noreferrer">WSL table</a></p>
+    <p style="color:#9a9a9a;font-size:0.82rem;">Transfer items are labelled by certainty. Anything described as a rumour, link or gossip item is exactly that, and is not reported here as fact.</p>
+    <p style="text-align:center;padding-top:0.6rem;"><a href="https://stoppagetimefc.com/" target="_blank" rel="noopener noreferrer">Part of Stoppage Time</a></p>
+  </div>
+
+</div>
+</div>
+
+<script>
+(function(){
+  var btn = document.getElementById('toggleAll');
+  var body = document.getElementById('editionBody');
+  if(!btn || !body) return;
+  btn.addEventListener('click', function(){
+    var open = btn.getAttribute('aria-expanded') === 'true';
+    body.style.display = open ? 'none' : '';
+    btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    btn.textContent = open ? 'Expand all' : 'Collapse all';
+  });
+})();
+</script>
+</body>
+</html>
