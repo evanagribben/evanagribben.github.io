@@ -3,12 +3,28 @@
   "url": "https://evanagribben.github.io",
   "editions": [
     {
+      "slug": "juventus-digest-2026-12-24",
+      "pub": "juventus-digest",
+      "date": "2026-12-24",
+      "title": "A statement in Rome, and the lapse Spalletti keeps warning about",
+      "dek": "Juventus closed 2026 with a 3-0 win at Roma, but Spalletti's warning about lapses in focus frames a January of three games in eight days and a busy window.",
+      "src": "1Rl-7ckW9BD6ZygMlb2GGUJSljapAAzHB@2026-12-24T18:36:53.029Z"
+    },
+    {
       "slug": "inter-digest-2026-12-24",
       "pub": "inter-digest",
       "date": "2026-12-24",
       "title": "Isaksen's double hands Lazio the Supercoppa and leaves Inter searching for answers",
       "dek": "Lazio beat Inter 2-1 in the Supercoppa final at San Siro, exposing the injuries, lost duels and defensive frailty Chivu must fix before the January 6 rematch in Rome.",
       "src": "1PXk77tkEV_Mf03lUjYp-AwZaI6txN481@2026-12-24T13:05:59.663Z"
+    },
+    {
+      "slug": "como-digest-2026-12-24",
+      "pub": "como-digest",
+      "date": "2026-12-24",
+      "title": "Level with Roma, chasing more: Como's point at San Siro and the January question",
+      "dek": "Como drew 1-1 at Milan to end 2026 fifth in Serie A on 33 points, level with Roma, as a January hunt for a striker begins.",
+      "src": "1kcOTIknOApKw_MJooEvwzqPAMcVZTERX@2026-12-24T19:31:00.632Z"
     },
     {
       "slug": "ac-milan-digest-2026-12-24",
