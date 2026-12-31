@@ -3,12 +3,28 @@
   "url": "https://evanagribben.github.io",
   "editions": [
     {
+      "slug": "juventus-digest-2026-12-31",
+      "pub": "juventus-digest",
+      "date": "2026-12-31",
+      "title": "The 120 million euro question: why Juventus can afford to wait on Yildiz",
+      "dek": "PSG want Kenan Yildiz but had not bid by New Year's Eve; Juventus see 120 million euros as the floor while a UEFA settlement shapes every January decision.",
+      "src": "100t1rj9lTf9GKGP1vZiZ5NsTQ2JXkjdC@2026-12-31T18:44:05.699Z"
+    },
+    {
       "slug": "inter-digest-2026-12-31",
       "pub": "inter-digest",
       "date": "2026-12-31",
       "title": "Four days, two tests: Inter's 2027 starts with a chance to reel Lazio in",
       "dek": "Inter restart against Sassuolo on Sunday and visit unbeaten leaders Lazio on Wednesday, five points behind, without Dimarco and with their defence under scrutiny.",
       "src": "1Qefs-EF_Q79urbt52Kt1KHtMzHBMuIcV@2026-12-31T13:08:17.048Z"
+    },
+    {
+      "slug": "como-digest-2026-12-31",
+      "pub": "como-digest",
+      "date": "2026-12-31",
+      "title": "Best defence in Italy, one striker standing: Como's January problem",
+      "dek": "Como have Serie A's best defence but only its joint eighth-best attack, and with Moise Kean injured they are hunting a cheap January striker.",
+      "src": "13AmnGQKyMH5dWsQeVUqwD345Tos9ybLQ@2026-12-31T19:34:21.255Z"
     },
     {
       "slug": "ac-milan-digest-2026-12-31",
